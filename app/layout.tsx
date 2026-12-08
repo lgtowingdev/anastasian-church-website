@@ -1,0 +1,45 @@
+import type { Metadata } from "next";
+import Script from "next/script";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
+import { JsonLd } from "@/components/json-ld";
+import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
+import { siteUrl } from "@/lib/site";
+import { body, display, displayItalic, ui } from "./fonts";
+import "./globals.css";
+
+const themeBoot = `(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();`;
+
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl()),
+  title: { default: "The Anastasian Church", template: "%s · The Anastasian Church" },
+  description: "The Anastasian Church",
+  applicationName: "The Anastasian Church",
+  authors: [{ name: "The Anastasian Church" }],
+  openGraph: { siteName: "The Anastasian Church", type: "website" },
+  twitter: { card: "summary_large_image" },
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html
+      lang="en"
+      data-theme="dark"
+      suppressHydrationWarning
+      className={`${display.variable} ${displayItalic.variable} ${body.variable} ${ui.variable}`}
+    >
+      <body>
+        <Script id="theme-boot" strategy="beforeInteractive">
+          {themeBoot}
+        </Script>
+        <a className="skip" href="#content">
+          Skip to content
+        </a>
+        <Header />
+        {children}
+        <Footer />
+        <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
+      </body>
+    </html>
+  );
+}
