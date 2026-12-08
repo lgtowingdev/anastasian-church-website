@@ -1,6 +1,5 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { BookBanner } from "@/components/book-banner";
 import { ContinueReading } from "@/components/continue-reading";
 import { JsonLd } from "@/components/json-ld";
 import { Sign } from "@/components/sign";
@@ -45,7 +44,6 @@ export default function HomePage() {
           Search
         </a>
       </div>
-      <BookBanner variant="feature" />
       <ShareMenu title="The Anastasian Church" path="/" image="/og/home" />
       <h2>The Book of Anastasis</h2>
       <ul className="book-list">

@@ -1,5 +1,4 @@
 import { notFound } from "next/navigation";
-import { BookBanner } from "@/components/book-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
 import { ReaderShell } from "@/components/reader-shell";
@@ -112,7 +111,6 @@ export default async function ChapterPage({ params }: { params: Params }) {
             </span>
           ))}
         </p>
-        <BookBanner variant="quiet" />
       </ReaderShell>
     </main>
   );

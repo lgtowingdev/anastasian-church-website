@@ -1,4 +1,3 @@
-import { BookBanner } from "./book-banner";
 import { CHANNEL, readBookLinks } from "@/lib/site";
 
 export function Footer() {
@@ -19,7 +18,6 @@ export function Footer() {
           YouTube {CHANNEL.handle}
         </a>
       </p>
-      <BookBanner variant="footer" />
       <p className="motto">We restore. We prepare. We rise.</p>
     </footer>
   );

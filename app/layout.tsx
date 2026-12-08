@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { BookBanner } from "@/components/book-banner";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <Header />
         {children}
+        <BookBanner />
         <Footer />
         <TabBar />
         <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />

@@ -148,10 +148,11 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0.4rem 0;
 }
 .frame h1 { font-size: clamp(1.2rem, 3vw, 1.6rem); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 1.2rem 0 0; }
-.sign-img { display: block; background: #fff; object-fit: cover; object-position: center; }
-.sign-header { width: 2.15rem; height: 2.7rem; border-radius: 0.2rem; }
-.sign-hero { width: min(11rem, 42vw); height: auto; margin: 0.8rem auto; object-fit: contain; }
-.sign-inline { width: 7.5rem; height: auto; margin: 0.6rem 0; object-fit: contain; }
+.sign-img { display: block; background: transparent; object-fit: contain; object-position: center; }
+.sign-header { width: 2.15rem; height: 2.7rem; }
+.sign-hero { width: min(12rem, 46vw); height: auto; margin: 0.8rem auto; }
+.sign-inline { width: 7.5rem; height: auto; margin: 0.6rem 0; }
+[data-theme="light"] .sign-img { filter: brightness(0.48) saturate(1.55); }
 .lede { color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 1.2rem 0; }
 .btn, button.btn, a.btn {
@@ -260,24 +261,21 @@ label { display: flex; flex-direction: column; gap: 0.25rem; font-family: var(--
 .lite button { all: unset; cursor: pointer; display: block; width: 100%; position: relative; }
 .lite iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
 .lite.short iframe, .lite.short img { aspect-ratio: 9 / 16; object-fit: cover; max-height: 70vh; }
-.book-banner {
-  display: grid;
-  gap: 1rem;
-  border: 1px solid var(--line);
-  padding: 0.9rem;
-  margin: 1.4rem 0;
-  background: var(--bg-2);
+.book-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: min(1120px, calc(100% - 2rem));
+  min-height: 64px;
+  height: 72px;
+  margin: 0 auto;
+  padding: 0 0.2rem;
+  box-sizing: border-box;
 }
-.book-banner img { width: min(180px, 46vw); height: auto; }
-.banner-title {
-  font-family: var(--font-display), Georgia, serif;
-  font-size: 1.7rem;
-  margin: 0;
-}
-.banner-actions, .formats { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; }
-.format { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; }
-.book-banner-footer { background: transparent; border: 0; padding: 0.4rem 0; margin: 0.4rem 0; }
-.book-banner-quiet { grid-template-columns: auto 1fr; align-items: center; }
+.book-strip img { height: 56px; width: auto; flex: none; }
+.book-strip p { margin: 0; flex: 1; font-size: 0.95rem; line-height: 1.25; }
+.book-strip-actions { display: flex; gap: 0.4rem; flex: none; }
+.book-strip-btn { min-height: 40px; padding: 0 0.65rem; font-size: 0.8rem; }
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 1.4rem 1rem 2.4rem;
@@ -303,7 +301,6 @@ h2, h3 { font-family: var(--font-display), Georgia, serif; font-weight: 600; lin
   .mobile-chapters { display: none; }
   .desktop-chapters { display: block; }
   .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .book-banner-feature { grid-template-columns: 200px 1fr; align-items: center; }
   .frame { padding: 3.2rem 2rem 2.2rem; }
 }
 @media (min-width: 1200px) {
@@ -432,11 +429,14 @@ html[data-reader-font="sans"] .scripture-flow { font-family: var(--font-ui), "Se
     background: var(--bg);
     border-top: 1px solid var(--line);
   }
+  .book-strip { height: auto; min-height: 64px; padding: 0.35rem 0; }
+  .book-strip img { height: 48px; }
+  .book-strip p { font-size: 0.82rem; }
   .reader-page { padding-bottom: 8rem; }
   .verse-tools { bottom: 6.6rem; }
 }
 @media print {
-  .site-header, .site-footer, .share, .book-banner, .theme-toggle, .pager, .tab-bar, .reader-bar, .reader-arrows, .verse-tools, .sheet { display: none !important; }
+  .site-header, .site-footer, .share, .book-strip, .theme-toggle, .pager, .tab-bar, .reader-bar, .reader-arrows, .verse-tools, .sheet { display: none !important; }
   body { background: #fff; color: #000; }
   a { color: #000; }
 }

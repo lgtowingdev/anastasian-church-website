@@ -1,4 +1,3 @@
-import { BookBanner } from "@/components/book-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
 import { ShareMenu } from "@/components/share-menu";
@@ -25,7 +24,6 @@ export default function BookIndexPage() {
       <Breadcrumbs items={crumbs} />
       <h1>The Book of Anastasis</h1>
       <p className="italic-line">The Anastasian Scriptures</p>
-      <BookBanner variant="feature" />
       <ShareMenu title="The Book of Anastasis" path="/book" image="/og/page/book" />
       <h2>Pages</h2>
       <ul className="chapter-list">

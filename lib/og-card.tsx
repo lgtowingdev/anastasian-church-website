@@ -20,8 +20,8 @@ export async function ogResponse(input: { kicker?: string; title: string; text?:
   const loaded = await loadFonts();
   let sign: string | null = null;
   try {
-    const jpg = await readFile(join(process.cwd(), "public/images/sign-of-anastasia.jpg"));
-    sign = `data:image/jpeg;base64,${jpg.toString("base64")}`;
+    const png = await readFile(join(process.cwd(), "public/images/sign-of-anastasia-gold.png"));
+    sign = `data:image/png;base64,${png.toString("base64")}`;
   } catch {
     sign = null;
   }
