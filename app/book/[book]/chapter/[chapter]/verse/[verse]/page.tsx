@@ -75,7 +75,7 @@ export default async function VersePage({ params }: { params: Params }) {
       <p className="kicker">{title}</p>
       <h1>{verse.id}</h1>
       <Prose text={verse.text} />
-      {verse.showSign ? <Sign className="sign-inline" /> : null}
+      {verse.showSign ? <Sign variant="inline" /> : null}
       <ShareMenu title={title} path={path} text={plain(verse.text)} image={`/og/verse/${book.slug}/${chapter.slug}/${verseSlug(verse.id)}`} />
       <nav className="pager" aria-label="Verses">
         {neighbors.prev ? (

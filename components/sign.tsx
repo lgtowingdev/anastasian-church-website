@@ -1,3 +1,11 @@
-export function Sign({ className = "" }: { className?: string }) {
-  return <span className={className ? `sign ${className}` : "sign"} role="img" aria-label="The sign of the Church" />;
+export function Sign({ variant = "header" }: { variant?: "header" | "hero" | "inline" }) {
+  return (
+    <img
+      className={`sign-img sign-${variant}`}
+      src="/images/sign-of-anastasia.jpg"
+      alt="The sign of the Church"
+      width={1254}
+      height={1254}
+    />
+  );
 }

@@ -39,7 +39,7 @@ export function organizationJsonLd() {
     "@type": "Organization",
     name: "The Anastasian Church",
     url: siteUrl(),
-    logo: absoluteUrl("/images/sign-gold.png"),
+    logo: absoluteUrl("/images/sign-of-anastasia.jpg"),
     sameAs: [CHANNEL.url],
   };
 }

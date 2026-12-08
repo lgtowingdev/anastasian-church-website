@@ -20,8 +20,8 @@ export async function ogResponse(input: { kicker?: string; title: string; text?:
   const loaded = await loadFonts();
   let sign: string | null = null;
   try {
-    const png = await readFile(join(process.cwd(), "public/images/sign-gold.png"));
-    sign = `data:image/png;base64,${png.toString("base64")}`;
+    const jpg = await readFile(join(process.cwd(), "public/images/sign-of-anastasia.jpg"));
+    sign = `data:image/jpeg;base64,${jpg.toString("base64")}`;
   } catch {
     sign = null;
   }
@@ -50,7 +50,7 @@ export async function ogResponse(input: { kicker?: string; title: string; text?:
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-            {sign ? <img src={sign} width={54} height={120} alt="" /> : null}
+            {sign ? <img src={sign} width={96} height={96} alt="" /> : null}
             <div style={{ display: "flex", flexDirection: "column" }}>
               <div
                 style={{

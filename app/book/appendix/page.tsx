@@ -1,8 +1,10 @@
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
+import { ReaderShell } from "@/components/reader-shell";
 import { RichText } from "@/components/rich-text";
 import { ShareMenu } from "@/components/share-menu";
 import { getCorpus } from "@/lib/content";
+import { neighborStops, pickerBooks } from "@/lib/reading";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { excerpt } from "@/lib/text";
 
@@ -18,8 +20,9 @@ export function generateMetadata() {
 
 export default function AppendixPage() {
   const appendix = getCorpus().appendix;
+  const neighbors = neighborStops("/book/appendix");
   return (
-    <main id="content" className="page">
+    <main id="content" className="page reader-page">
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "The Anastasian Church", path: "/" },
@@ -34,6 +37,7 @@ export default function AppendixPage() {
           { label: appendix.title },
         ]}
       />
+      <ReaderShell path="/book/appendix" barLabel="Appendix" books={pickerBooks()} prev={neighbors.prev} next={neighbors.next}>
       <h1>{appendix.title}</h1>
       <RichText markdown={appendix.intro} />
       <ShareMenu title={appendix.title} path="/book/appendix" image="/og/page/appendix" />
@@ -45,6 +49,7 @@ export default function AppendixPage() {
           <RichText markdown={item.body} />
         </section>
       ))}
+      </ReaderShell>
     </main>
   );
 }

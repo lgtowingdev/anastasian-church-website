@@ -2,11 +2,13 @@ import { notFound } from "next/navigation";
 import { BookBanner } from "@/components/book-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
-import { Prose } from "@/components/rich-text";
+import { ReaderShell } from "@/components/reader-shell";
+import { Inline } from "@/components/rich-text";
 import { ShareMenu } from "@/components/share-menu";
 import { Sign } from "@/components/sign";
-import { findBook, findChapter, getCorpus, neighborChapters } from "@/lib/content";
+import { findBook, findChapter, getCorpus } from "@/lib/content";
 import { chapterPath, verseLabel, versePath } from "@/lib/paths";
+import { barLabelFor, neighborStops, pickerBooks } from "@/lib/reading";
 import { breadcrumbJsonLd, chapterJsonLd, pageMetadata } from "@/lib/seo";
 import { excerpt, plain } from "@/lib/text";
 
@@ -34,6 +36,27 @@ export async function generateMetadata({ params }: { params: Params }) {
   });
 }
 
+function verseMark(id: string): string {
+  const index = id.indexOf(":");
+  return index < 0 ? id : id.slice(index + 1);
+}
+
+function VerseWords({ text }: { text: string }) {
+  const parts = text.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
+  if (parts.length <= 1) {
+    return <Inline text={(parts[0] || "").replace(/\n+/g, " ")} />;
+  }
+  return (
+    <span className="verse-block">
+      {parts.map((part, index) => (
+        <span className="verse-para" key={index}>
+          <Inline text={part.replace(/\n+/g, " ")} />
+        </span>
+      ))}
+    </span>
+  );
+}
+
 export default async function ChapterPage({ params }: { params: Params }) {
   const { book: bookSlug, chapter: chapterSlug } = await params;
   const book = findBook(bookSlug);
@@ -41,9 +64,9 @@ export default async function ChapterPage({ params }: { params: Params }) {
   if (!book || !chapter) notFound();
   const path = chapterPath(book, chapter);
   const bookTitle = book.slug === "closing" ? book.label : `${book.label} — ${book.title}`;
-  const neighbors = neighborChapters(book.slug, chapter.slug);
+  const neighbors = neighborStops(path);
   return (
-    <main id="content" className="page">
+    <main id="content" className="page reader-page">
       <JsonLd
         data={[
           chapterJsonLd(chapter.heading, path, chapter.number),
@@ -63,69 +86,34 @@ export default async function ChapterPage({ params }: { params: Params }) {
           { label: chapter.heading },
         ]}
       />
-      <div className="reader">
-        <div className="chapter-jump">
-          <details className="mobile-chapters">
-            <summary>Chapters</summary>
-            <nav className="side-nav" aria-label="Chapters">
-              {book.chapters.map((item) => (
-                <a key={item.slug} href={chapterPath(book, item)} aria-current={item.slug === chapter.slug ? "page" : undefined}>
-                  {item.heading}
-                </a>
-              ))}
-            </nav>
-          </details>
-          <nav className="side-nav desktop-chapters" aria-label="Chapters">
-            {book.chapters.map((item) => (
-              <a key={item.slug} href={chapterPath(book, item)} aria-current={item.slug === chapter.slug ? "page" : undefined}>
-                {item.heading}
-              </a>
-            ))}
-          </nav>
-        </div>
-        <article>
-          <p className="kicker">{book.label}</p>
-          <h1>{chapter.heading}</h1>
-          <ShareMenu compact title={`${book.label} · ${chapter.heading}`} path={path} image={`/og/chapter/${book.slug}/${chapter.slug}`} />
+      <ReaderShell path={path} barLabel={barLabelFor(path)} books={pickerBooks()} prev={neighbors.prev} next={neighbors.next}>
+        <h1>{chapter.heading}</h1>
+        <ShareMenu
+          title={`${book.label} · ${chapter.heading}`}
+          path={path}
+          image={`/og/chapter/${book.slug}/${chapter.slug}`}
+        />
+        <p className="scripture-flow">
           {chapter.verses.map((verse) => (
-            <section className="verse" id={verse.id} key={verse.id}>
-              <a className="verse-num" href={versePath(book, chapter, verse)}>
-                {verse.id}
+            <span
+              className="verse-inline"
+              id={verse.id}
+              key={verse.id}
+              data-verse={verse.id}
+              data-path={versePath(book, chapter, verse)}
+              data-title={verseLabel(book, verse.id)}
+              data-text={plain(verse.text)}
+            >
+              <a className="verse-sup" href={versePath(book, chapter, verse)}>
+                {verseMark(verse.id)}
               </a>
-              <div>
-                <Prose text={verse.text} className="" />
-                {verse.showSign ? <Sign className="sign-inline" /> : null}
-                <ShareMenu
-                  compact
-                  title={verseLabel(book, verse.id)}
-                  path={versePath(book, chapter, verse)}
-                  text={plain(verse.text)}
-                  image={`/og/verse/${book.slug}/${chapter.slug}/${verse.id.replace(":", ".")}`}
-                />
-              </div>
-            </section>
+              <VerseWords text={verse.text} />
+              {verse.showSign ? <Sign variant="inline" /> : null}{" "}
+            </span>
           ))}
-          <nav className="pager" aria-label="Chapters">
-            {neighbors.prev ? (
-              <a rel="prev" href={chapterPath(neighbors.prev.book, neighbors.prev.chapter)}>
-                <span>Previous</span>
-                {neighbors.prev.chapter.heading}
-              </a>
-            ) : (
-              <span />
-            )}
-            {neighbors.next ? (
-              <a rel="next" href={chapterPath(neighbors.next.book, neighbors.next.chapter)}>
-                <span>Next</span>
-                {neighbors.next.chapter.heading}
-              </a>
-            ) : (
-              <span />
-            )}
-          </nav>
-          <BookBanner variant="quiet" />
-        </article>
-      </div>
+        </p>
+        <BookBanner variant="quiet" />
+      </ReaderShell>
     </main>
   );
 }

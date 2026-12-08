@@ -89,7 +89,7 @@ export function RichText({ markdown }: { markdown: string }) {
   return (
     <div className="prose">
       {toBlocks(markdown).map((block, index) => {
-        if (block.type === "sign") return <Sign key={index} />;
+        if (block.type === "sign") return <Sign key={index} variant="inline" />;
         if (block.type === "quote") {
           return (
             <blockquote key={index}>

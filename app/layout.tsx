@@ -3,12 +3,13 @@ import Script from "next/script";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
+import { TabBar } from "@/components/tab-bar";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 import { siteUrl } from "@/lib/site";
 import { body, display, displayItalic, ui } from "./fonts";
 import "./globals.css";
 
-const themeBoot = `(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();`;
+const themeBoot = `(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}try{var raw=localStorage.getItem("reader-settings");if(!raw)return;var s=JSON.parse(raw);if(s.size)document.documentElement.style.setProperty("--reader-size",s.size+"px");if(s.font==="serif"||s.font==="sans")document.documentElement.setAttribute("data-reader-font",s.font);}catch(e){}})();`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         {children}
         <Footer />
+        <TabBar />
         <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
       </body>
     </html>
