@@ -24,7 +24,11 @@ export function Header() {
         ))}
       </nav>
       <details className="nav-toggle">
-        <summary>Menu</summary>
+        <summary aria-label="Menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </summary>
         <nav className="nav-links" aria-label="Primary">
           {links.map((link) => (
             <a key={link.href} href={link.href}>

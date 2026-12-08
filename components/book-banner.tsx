@@ -5,7 +5,10 @@ export function BookBanner() {
   return (
     <aside className="book-strip" aria-label="The Book of Anastasis">
       <img src="/images/book-cover.jpg" alt="" width={32} height={48} />
-      <p className="book-strip-title">The Book of Anastasis, in paperback and Kindle</p>
+      <p className="book-strip-title">
+        <span className="book-strip-long">The Book of Anastasis, in paperback and Kindle</span>
+        <span className="book-strip-short">The Book of Anastasis</span>
+      </p>
       <div className="book-strip-actions">
         <FormatLink label="Paperback" href={links.paperbackUrl} />
         <FormatLink label="Kindle" href={links.kindleUrl} />
