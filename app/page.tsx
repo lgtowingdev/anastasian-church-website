@@ -4,7 +4,6 @@ import { ContinueReading } from "@/components/continue-reading";
 import { JsonLd } from "@/components/json-ld";
 import { Sign } from "@/components/sign";
 import { ShareMenu } from "@/components/share-menu";
-import { getCorpus } from "@/lib/content";
 import { bookJsonLd, pageMetadata } from "@/lib/seo";
 import { excerpt } from "@/lib/text";
 
@@ -18,7 +17,6 @@ export const metadata = pageMetadata({
 });
 
 export default function HomePage() {
-  const corpus = getCorpus();
   return (
     <main id="content" className="page">
       <JsonLd data={bookJsonLd()} />
@@ -45,16 +43,6 @@ export default function HomePage() {
         </a>
       </div>
       <ShareMenu title="The Anastasian Church" path="/" image="/og/home" />
-      <h2>The Book of Anastasis</h2>
-      <ul className="book-list">
-        {corpus.books.map((book) => (
-          <li key={book.slug}>
-            <a href={`/book/${book.slug}`}>
-              <span>{book.slug === "closing" ? book.label : `${book.label} — ${book.title}`}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
     </main>
   );
 }
