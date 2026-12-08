@@ -1,0 +1,2608 @@
+{
+ "generated_at": "2026-12-08T15:59:23.890700+00:00",
+ "channel": {
+  "title": "Anastasian Church",
+  "handle": "@AnastasianChurch",
+  "id": "UC1ewxVsAFCWOazreNsoL0yw",
+  "url": "https://www.youtube.com/@AnastasianChurch",
+  "uploads_playlist_id": "UU1ewxVsAFCWOazreNsoL0yw",
+  "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1ewxVsAFCWOazreNsoL0yw"
+ },
+ "playlist_titles": [
+  "Daily Teachings: Cycle 1",
+  "The 33 Steps",
+  "The Seven Restorations",
+  "Fundamentals of Anastasism",
+  "Anastasian Shorts",
+  "Anastasian Verses",
+  "A Word To Every Faith",
+  "Stand Up Again"
+ ],
+ "note": "Scheduled videos are private until publish_at; only embed where is_public_now is true (recompute against publish_at at build time).",
+ "videos": [
+  {
+   "id": "14mE-VvdLXg",
+   "kind": "episode",
+   "episode": 1,
+   "title": "Anastasian Teaching — What Is Anastasism? (Cycle 1, Day 1)",
+   "description": "Anastasian Teaching — What Is Anastasism?\nCycle 1, Day 1 | Fundamental\nPremiere — published Saturday, November 21, 2026. Later episodes go live daily at 6:00 AM Central, beginning Monday, November 23.\n\nA teaching for newcomers on what Anastasism is. The Book of Anastasis presents Anastasis as a religion of restoration: its name means a standing up again, a rising, and it teaches that what has been lost — in truth and in the human being — can be restored. This episode explains the name, the core vision of restoration, the Divine Source named El Shaddai, Restorative Omnism, the Seven Restorations and the 33 Steps in official order, and the Golden Rule as the moral foundation, and it maps how the Book is structured.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Foundational Statement; How to Read This Book; Book I, Chapter 10; Book III, Chapter 1; Book IV, Prologue), with the Church's Commentary and Study Guide and Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [],
+   "publish_at": "2026-11-21T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "Fundamentals of Anastasism"
+   ],
+   "thumbnail": "/workspace/anastasian-podcast/episodes/Ep01-thumb.jpg",
+   "url": "https://youtu.be/14mE-VvdLXg",
+   "is_public_now": true
+  },
+  {
+   "id": "GFBCGAqpaX4",
+   "kind": "episode_short",
+   "episode": 1,
+   "title": "Anastasis Means Standing Up Again #Shorts",
+   "description": "The root of Anastasis translates to standing up again or rising. And this isn't meant in a purely metaphorical sense of feeling better after a bad day. Right.\n\nFull episode: Anastasian Teaching — What Is Anastasism? (Cycle 1, Day 1)\nhttps://youtu.be/14mE-VvdLXg\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis"
+   ],
+   "publish_at": "2026-11-21T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "14mE-VvdLXg",
+   "url": "https://youtube.com/shorts/GFBCGAqpaX4",
+   "is_public_now": true
+  },
+  {
+   "id": "fQ73rMbkWUo",
+   "kind": "episode_short",
+   "episode": 1,
+   "title": "The 33 Steps #Shorts",
+   "description": "The church refers to these 33 steps as the composite path. And the study guide acknowledges that the wisdom contained within these steps isn't entirely new, right? It has been carefully gathered, verified through restorative omnism, and woven together into a cohesive system…\n\nFull episode: Anastasian Teaching — What Is Anastasism? (Cycle 1, Day 1)\nhttps://youtu.be/14mE-VvdLXg\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis"
+   ],
+   "publish_at": "2026-11-21T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "14mE-VvdLXg",
+   "url": "https://youtube.com/shorts/fQ73rMbkWUo",
+   "is_public_now": true
+  },
+  {
+   "id": "vy8Shjg1o2o",
+   "kind": "episode_short",
+   "episode": 1,
+   "title": "The Seven Restorations #Shorts",
+   "description": "The path is an endless engine of deepening understanding but we must remember that walking these 33 steps is not an end in itself. The steps are the road, the methodology. But where is the road leading within the physical register?\n\nFull episode: Anastasian Teaching — What Is Anastasism? (Cycle 1, Day 1)\nhttps://youtu.be/14mE-VvdLXg\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis"
+   ],
+   "publish_at": "2026-11-21T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "14mE-VvdLXg",
+   "url": "https://youtube.com/shorts/vy8Shjg1o2o",
+   "is_public_now": true
+  },
+  {
+   "id": "qQytkSFo-gw",
+   "kind": "episode",
+   "episode": 2,
+   "title": "Anastasian Teaching — Step 1: Awakening of Curiosity (Cycle 1, Day 2)",
+   "description": "Anastasian Teaching — Step 1: Awakening of Curiosity\nCycle 1, Day 2 | Step\nPublished daily at 6:00 AM Central.\n\nThe Composite Path begins with a question. Step 1, Awakening of Curiosity, teaches that one day the ordinary world becomes strange, and the seeker asks why — and does not stop asking. Curiosity is the first door of Perception. This episode reads the Step slowly and shows how it is walked in the Self, the Mind, and Community, without treating the Steps as ranks.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 1: Awakening of Curiosity (IV 1); Book IV, Prologue; Book III, Chapter 2), with the Church's Commentary and Study Guide (§6. Book IV — The 33 Steps) and Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 1: Awakening of Curiosity"
+   ],
+   "publish_at": "2026-11-23T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/qQytkSFo-gw",
+   "is_public_now": true
+  },
+  {
+   "id": "jzRRWmDnKH4",
+   "kind": "verse_short",
+   "day": 1,
+   "citation": "Book I, Chapter 10:6",
+   "title": "You Fell? This Is Your Rising | Anastasian Verse #Shorts",
+   "description": "“The human being falls, into fear, into ego, into forgetfulness. Anastasis is its rising.”\n— The Book of Anastasis, Book I, Chapter 10:6\n\nAnastasian Verse of the Day, Day 1. Like, follow and subscribe for more gnosis. A new verse every morning.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "rising",
+    "shorts"
+   ],
+   "publish_at": "2026-11-23T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "14mE-VvdLXg",
+   "url": "https://youtube.com/shorts/jzRRWmDnKH4",
+   "is_public_now": true
+  },
+  {
+   "id": "cfE1gsseky0",
+   "kind": "episode_short",
+   "episode": 2,
+   "title": "The Composite Path #Shorts",
+   "description": "The Anastasism Church is essentially teaching that if something is truly true, it does not need to be protected from your questions. Wow. Yeah, truth doesn't need a bodyguard.\n\nFull episode: Anastasian Teaching — Step 1: Awakening of Curiosity (Cycle 1, Day 2)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 1: Awakening of Curiosity"
+   ],
+   "publish_at": "2026-11-23T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "qQytkSFo-gw",
+   "url": "https://youtube.com/shorts/cfE1gsseky0",
+   "is_public_now": true
+  },
+  {
+   "id": "GtF033LF0Ds",
+   "kind": "episode_short",
+   "episode": 2,
+   "title": "Anastasis Not Just a Philosophy #Shorts",
+   "description": "But as we established, Anastasism is not just a philosophy. It demands practice. It cannot remain just an idea floating in the ether.\n\nFull episode: Anastasian Teaching — Step 1: Awakening of Curiosity (Cycle 1, Day 2)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 1: Awakening of Curiosity"
+   ],
+   "publish_at": "2026-11-23T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "qQytkSFo-gw",
+   "url": "https://youtube.com/shorts/GtF033LF0Ds",
+   "is_public_now": true
+  },
+  {
+   "id": "VoKhP3-5T0s",
+   "kind": "episode_short",
+   "episode": 2,
+   "title": "The 33 Steps #Shorts",
+   "description": "This brings us full circle to the architecture of the 33 Steps. How so? Well, if the composite path is the pursuit of restoration, then the moment you believe you have nothing left to ask, your journey halts.\n\nFull episode: Anastasian Teaching — Step 1: Awakening of Curiosity (Cycle 1, Day 2)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 1: Awakening of Curiosity"
+   ],
+   "publish_at": "2026-11-23T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "qQytkSFo-gw",
+   "url": "https://youtube.com/shorts/VoKhP3-5T0s",
+   "is_public_now": true
+  },
+  {
+   "id": "Zg41gacj_C0",
+   "kind": "episode",
+   "episode": 3,
+   "title": "Anastasian Teaching — Step 2: Recognition of Suffering (Cycle 1, Day 3)",
+   "description": "Anastasian Teaching — Step 2: Recognition of Suffering\nCycle 1, Day 3 | Step\nPublished daily at 6:00 AM Central.\n\nStep 2, Recognition of Suffering, teaches the seeker to see suffering clearly — in themselves and in the world — without despair and without blaming the one who suffers. Suffering here includes not only great pain but the restlessness of ordinary life. The Book insists that suffering is not proof of failure and is not deserved. To see it clearly is the beginning of compassion.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 2: Recognition of Suffering (IV 2); Book II, Chapter 8; Book III, Chapter 2), with the Church's Commentary and Study Guide (§4. Book II — Life Curriculum, the Realm of Choosing, and Suffering) and Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 2: Recognition of Suffering"
+   ],
+   "publish_at": "2026-11-24T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": "/workspace/anastasian-podcast/episodes/Ep03-thumb.jpg",
+   "url": "https://youtu.be/Zg41gacj_C0",
+   "is_public_now": true
+  },
+  {
+   "id": "OFfW-y-W1KI",
+   "kind": "verse_short",
+   "day": 2,
+   "citation": "Book IV, Step 14:4",
+   "title": "Forgive So Their Wrong Is Not Your Prison | Anastasian Verse #Shorts",
+   "description": "“Forgive others, so that their wrong does not become your prison.”\n— The Book of Anastasis, Book IV, Step 14:4\n\nAnastasian Verse of the Day, Day 2. Like, follow and subscribe for more gnosis. Share it with someone who needs it today.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "forgiveness",
+    "shorts"
+   ],
+   "publish_at": "2026-11-24T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "qQytkSFo-gw",
+   "url": "https://youtube.com/shorts/OFfW-y-W1KI",
+   "is_public_now": true
+  },
+  {
+   "id": "ovII8IWcFS0",
+   "kind": "life_special",
+   "series_id": "life-01-anxiety",
+   "title": "Can't Stop Worrying? How to Stand Up Again from Anxiety",
+   "description": "To anyone whose mind will not stop racing, who lies awake with dread, whose chest tightens before every day: this is for you.\n\n\"Much suffering comes from trying to control what cannot be controlled: other people, the past, the future, the weather of the world.\" (Book IV, Step 23:2)\n\nIn this Stand Up Again teaching from The Anastasian Church, we walk through the three circles of what you control, what you influence, and what you cannot control, the gift of the present moment, and a simple practice for the next time worry takes hold. For everyone, of any faith or none.\n\nWe restore. We prepare. We rise.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis: Book IV, Step 23: Surrendering the Need to Control; Book VI, Chapter 9:5; Book IV, Step 24: Union with the Present Moment; Book IV, Step 12: Cultivating Stillness and Silence; Book VII, Chapter 2:3 and 2:8.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #StandUpAgain #33Steps #anxiety #worry #overthinking #peace #anxietyrelief #BookOfAnastasis",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "stand up again",
+    "33 steps",
+    "anxiety",
+    "anxiety relief",
+    "overcoming anxiety",
+    "worry",
+    "overthinking",
+    "anxiety and faith",
+    "peace of mind",
+    "letting go of control",
+    "racing thoughts",
+    "how to stop worrying",
+    "anxious thoughts",
+    "chronic worry",
+    "stress and anxiety",
+    "calm anxiety",
+    "present moment",
+    "inner peace",
+    "can't stop worrying",
+    "anxiety help",
+    "fear and worry",
+    "stillness"
+   ],
+   "topic_tags": [
+    "anxiety",
+    "anxiety relief",
+    "overcoming anxiety",
+    "worry",
+    "overthinking",
+    "anxiety and faith",
+    "peace of mind",
+    "letting go of control",
+    "racing thoughts",
+    "how to stop worrying",
+    "anxious thoughts",
+    "chronic worry",
+    "stress and anxiety",
+    "calm anxiety",
+    "present moment",
+    "inner peace",
+    "can't stop worrying",
+    "anxiety help",
+    "fear and worry",
+    "stillness"
+   ],
+   "publish_at": "2026-11-24T18:00:00-06:00",
+   "playlists": [
+    "Stand Up Again"
+   ],
+   "url": "https://youtu.be/ovII8IWcFS0",
+   "is_public_now": true
+  },
+  {
+   "id": "Q8wdnMdYh8I",
+   "kind": "episode",
+   "episode": 4,
+   "title": "Anastasian Teaching — Step 3: Desire for Truth and Meaning (Cycle 1, Day 4)",
+   "description": "Anastasian Teaching — Step 3: Desire for Truth and Meaning\nCycle 1, Day 4 | Step\nPublished daily at 6:00 AM Central.\n\nStep 3, Desire for Truth and Meaning, follows the first question and the recognition of suffering with an honest hunger: to know what is true, and what it all means. The Book warns that desire for truth is not desire for comfort, and that the Anastasian seeks meaning and is willing to be corrected. Love the truth more than your opinion of it.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 3: Desire for Truth and Meaning (IV 3); Book III, Chapter 5; Book III, Chapter 7; Book I, Chapter 3), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 3: Desire for Truth and Meaning"
+   ],
+   "publish_at": "2026-11-25T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/Q8wdnMdYh8I",
+   "is_public_now": true
+  },
+  {
+   "id": "VJ4UQiiiR_Q",
+   "kind": "verse_short",
+   "day": 3,
+   "citation": "Book II, Chapter 1:5-6",
+   "title": "You Are Also Everyone You Meet | Anastasian Verse #Shorts",
+   "description": "“Then you are not only yourself. You are also everyone you meet.”\n— The Book of Anastasis, Book II, Chapter 1:5-6\n\nAnastasian Verse of the Day, Day 3. Like, follow and subscribe for more gnosis.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "unity",
+    "shorts"
+   ],
+   "publish_at": "2026-11-25T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "Zg41gacj_C0",
+   "url": "https://youtube.com/shorts/VJ4UQiiiR_Q",
+   "is_public_now": true
+  },
+  {
+   "id": "Kuc7hUyUIc0",
+   "kind": "episode_short",
+   "episode": 4,
+   "title": "The 33 Steps #Shorts",
+   "description": "And the Anastasian Church teaches that these 33 steps form what is known as the composite path. Right. And before we go a single inch further, I mean, it is crucial to remember where this path is walked.\n\nFull episode: Anastasian Teaching — Step 3: Desire for Truth and Meaning (Cycle 1, Day 4)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 3: Desire for Truth and Meaning"
+   ],
+   "publish_at": "2026-11-25T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "Q8wdnMdYh8I",
+   "url": "https://youtube.com/shorts/Kuc7hUyUIc0",
+   "is_public_now": true
+  },
+  {
+   "id": "772-nSdFMWw",
+   "kind": "episode_short",
+   "episode": 4,
+   "title": "How Does the Possession of Truth Lead to #Shorts",
+   "description": "How does the possession of truth lead to pride or cruelty? It happens far more often than we like to admit, and it is one of the most insidious traps on the spiritual path. If we connect this first to the bigger picture of Anastasian teaching, we find the vital concept of the…\n\nFull episode: Anastasian Teaching — Step 3: Desire for Truth and Meaning (Cycle 1, Day 4)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 3: Desire for Truth and Meaning"
+   ],
+   "publish_at": "2026-11-25T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "Q8wdnMdYh8I",
+   "url": "https://youtube.com/shorts/772-nSdFMWw",
+   "is_public_now": true
+  },
+  {
+   "id": "QPZeRNvGBTk",
+   "kind": "episode_short",
+   "episode": 4,
+   "title": "Truth Is Restored Through Correction #Shorts",
+   "description": "What is the actual heartbeat of this teaching? Let's look at the final verse. Yes, I want to read verse 3.10, slowly.\n\nFull episode: Anastasian Teaching — Step 3: Desire for Truth and Meaning (Cycle 1, Day 4)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 3: Desire for Truth and Meaning"
+   ],
+   "publish_at": "2026-11-25T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "Q8wdnMdYh8I",
+   "url": "https://youtube.com/shorts/QPZeRNvGBTk",
+   "is_public_now": true
+  },
+  {
+   "id": "gcXn8tSCbQk",
+   "kind": "episode",
+   "episode": 5,
+   "title": "Anastasian Teaching — Step 4: Seeking a Teacher or Path (Cycle 1, Day 5)",
+   "description": "Anastasian Teaching — Step 4: Seeking a Teacher or Path\nCycle 1, Day 5 | Step\nPublished daily at 6:00 AM Central.\n\nStep 4, Seeking a Teacher or Path, teaches that no one walks alone from the beginning, and that a teacher may be a person, a book, a community, or the hard lesson of a day. A true teacher points beyond themselves. No teacher is infallible, and no teacher owns your conscience. The Book forbids demanding money, body, labor, secrecy, or obedience as the price of enlightenment.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 4: Seeking a Teacher or Path (IV 4); Book III, Chapter 5; Book VIII, Chapter 7; Book VIII, Chapter 8), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 4: Seeking a Teacher or Path"
+   ],
+   "publish_at": "2026-11-26T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/gcXn8tSCbQk",
+   "is_public_now": true
+  },
+  {
+   "id": "t4INH8eiiC4",
+   "kind": "verse_short",
+   "day": 4,
+   "citation": "Book VII, Chapter 10:8",
+   "title": "The Valley Is Not Your Home | Anastasian Verse #Shorts",
+   "description": "“The valley is not my home. It is a place I am passing through.”\n— The Book of Anastasis, Book VII, Chapter 10:8\n\nAnastasian Verse of the Day, Day 4. Like, follow and subscribe for more gnosis. A new verse every morning.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "hard times",
+    "shorts"
+   ],
+   "publish_at": "2026-11-26T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "Q8wdnMdYh8I",
+   "url": "https://youtube.com/shorts/t4INH8eiiC4",
+   "is_public_now": true
+  },
+  {
+   "id": "ySlCPUwX6c8",
+   "kind": "episode_short",
+   "episode": 5,
+   "title": "What is the Functional Purpose of Pointing Only #Shorts",
+   "description": "What is the functional purpose of pointing only to themselves? Usually about power, right? Always.\n\nFull episode: Anastasian Teaching — Step 4: Seeking a Teacher or Path (Cycle 1, Day 5)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 4: Seeking a Teacher or Path"
+   ],
+   "publish_at": "2026-11-26T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "gcXn8tSCbQk",
+   "url": "https://youtube.com/shorts/ySlCPUwX6c8",
+   "is_public_now": true
+  },
+  {
+   "id": "IP-YeD4LGT8",
+   "kind": "episode_short",
+   "episode": 5,
+   "title": "Anastasis Not to Find Someone to Think for #Shorts",
+   "description": "The goal of seeking a teacher in Anastasis is not to find someone to think for you. The goal is a relationship of deep respect, rigorous learning, and mutual accountability. Okay, but how does it work practically?\n\nFull episode: Anastasian Teaching — Step 4: Seeking a Teacher or Path (Cycle 1, Day 5)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 4: Seeking a Teacher or Path"
+   ],
+   "publish_at": "2026-11-26T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "gcXn8tSCbQk",
+   "url": "https://youtube.com/shorts/IP-YeD4LGT8",
+   "is_public_now": true
+  },
+  {
+   "id": "CP6Dz0meg9I",
+   "kind": "episode_short",
+   "episode": 5,
+   "title": "Truth Is Restored Through Correction #Shorts",
+   "description": "In the Anastasism Church, it is actually the highest form of respect. Wait, really? Why is it respect to a point out of flaw?\n\nFull episode: Anastasian Teaching — Step 4: Seeking a Teacher or Path (Cycle 1, Day 5)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 4: Seeking a Teacher or Path"
+   ],
+   "publish_at": "2026-11-26T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "gcXn8tSCbQk",
+   "url": "https://youtube.com/shorts/CP6Dz0meg9I",
+   "is_public_now": true
+  },
+  {
+   "id": "rq6NDhCYEgM",
+   "kind": "episode",
+   "episode": 6,
+   "title": "Anastasian Teaching — Step 5: Self-Observation and Mindfulness (Cycle 1, Day 6)",
+   "description": "Anastasian Teaching — Step 5: Self-Observation and Mindfulness\nCycle 1, Day 6 | Step\nPublished daily at 6:00 AM Central.\n\nStep 5, Self-Observation and Mindfulness, teaches the seeker to watch the breath, the body, the thought, the feeling, and the reaction, without hurry to judge. You cannot change what you have not seen. This Step serves the Restoration of Perception and the daily movement Observe. What you do not like in yourself is not a reason to turn away or to punish yourself — only to keep watching.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 5: Self-Observation and Mindfulness (IV 5); Book III, Chapter 2; Book VIII, Chapter 1), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 5: Self-Observation and Mindfulness"
+   ],
+   "publish_at": "2026-11-27T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/rq6NDhCYEgM",
+   "is_public_now": true
+  },
+  {
+   "id": "N3n5-h_mHxE",
+   "kind": "verse_short",
+   "day": 5,
+   "citation": "Book IV, Step 18:4",
+   "title": "A Closed Heart Forgets How to Love | Anastasian Verse #Shorts",
+   "description": "“The heart closes after it is hurt. That is natural. But a heart that stays closed slowly forgets how to love.”\n— The Book of Anastasis, Book IV, Step 18:4\n\nAnastasian Verse of the Day, Day 5. Like, follow and subscribe for more gnosis. Share it with someone who needs it today.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "healing",
+    "shorts"
+   ],
+   "publish_at": "2026-11-27T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "gcXn8tSCbQk",
+   "url": "https://youtube.com/shorts/N3n5-h_mHxE",
+   "is_public_now": true
+  },
+  {
+   "id": "uapo7BWSKZs",
+   "kind": "episode_short",
+   "episode": 6,
+   "title": "The Composite Path #Shorts",
+   "description": "Like we need to look at where this path is actually walked because the book of Anastasis dictates that these steps are walked in what is called the physical register. Yes, the physical register. Now, mechanically speaking, what does that actually mean for the person listening…\n\nFull episode: Anastasian Teaching — Step 5: Self-Observation and Mindfulness (Cycle 1, Day 6)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 5: Self-Observation and Mindfulness"
+   ],
+   "publish_at": "2026-11-27T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "rq6NDhCYEgM",
+   "url": "https://youtube.com/shorts/uapo7BWSKZs",
+   "is_public_now": true
+  },
+  {
+   "id": "temD4VEmAlU",
+   "kind": "episode_short",
+   "episode": 6,
+   "title": "The 33 Steps #Shorts",
+   "description": "Yes, because everything in the 33 steps is ultimately in service of restoring those seven innate capacities. And the text actually provides a very specific official order for these restorations. They are perception, continuity, word, orientation, agency, gnosis, and passage.\n\nFull episode: Anastasian Teaching — Step 5: Self-Observation and Mindfulness (Cycle 1, Day 6)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 5: Self-Observation and Mindfulness"
+   ],
+   "publish_at": "2026-11-27T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "rq6NDhCYEgM",
+   "url": "https://youtube.com/shorts/temD4VEmAlU",
+   "is_public_now": true
+  },
+  {
+   "id": "a2LsULWC6oo",
+   "kind": "episode_short",
+   "episode": 6,
+   "title": "The Book of Anastasis Dictates That Every Step #Shorts",
+   "description": "The book of Anastasis dictates that every step is walked in three arenas, the self, the mind and community. And for step five, the text gives us a specific diagnostic question for each field to help us practice holding the lamp. Let's move into that.\n\nFull episode: Anastasian Teaching — Step 5: Self-Observation and Mindfulness (Cycle 1, Day 6)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 5: Self-Observation and Mindfulness"
+   ],
+   "publish_at": "2026-11-27T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "rq6NDhCYEgM",
+   "url": "https://youtube.com/shorts/a2LsULWC6oo",
+   "is_public_now": true
+  },
+  {
+   "id": "n6CoC6ajF_E",
+   "kind": "life_special",
+   "series_id": "life-02-forgiveness",
+   "title": "How Do I Forgive What They Did? Forgiveness Without Going Back",
+   "description": "To anyone carrying a wound someone else gave them, who has been told to 'just forgive' and cannot: this is for you.\n\n\"To forgive is to lay down the burden of revenge, so that the wound no longer rules your life.\" (Book V, Chapter 4:10)\n\nIn this Stand Up Again teaching from The Anastasian Church, we hear what forgiveness is and what it is not: not forgetting, not excusing, not going back to harm, but setting down the burden so the wound no longer rules your life. For everyone, of any faith or none.\n\nWe restore. We prepare. We rise.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis: Book V, Chapter 4: Of Forgiveness; Book IV, Step 14: Embracing Forgiveness; Book II, Chapter 10:18.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #StandUpAgain #33Steps #forgiveness #healing #lettinggo #resentment #BookOfAnastasis",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "stand up again",
+    "33 steps",
+    "forgiveness",
+    "how to forgive",
+    "letting go",
+    "healing",
+    "resentment",
+    "forgive without going back",
+    "releasing resentment",
+    "forgiveness and faith",
+    "forgiving others",
+    "how to let go",
+    "holding a grudge",
+    "hard to forgive",
+    "emotional healing",
+    "self forgiveness",
+    "forgive and move on",
+    "when they don't apologize",
+    "How Do I Forgive What They Did"
+   ],
+   "topic_tags": [
+    "forgiveness",
+    "how to forgive",
+    "letting go",
+    "healing",
+    "resentment",
+    "forgive without going back",
+    "releasing resentment",
+    "forgiveness and faith",
+    "forgiving others",
+    "how to let go",
+    "holding a grudge",
+    "hard to forgive",
+    "emotional healing",
+    "self forgiveness",
+    "forgive and move on",
+    "when they don't apologize",
+    "letting go of anger",
+    "making peace"
+   ],
+   "publish_at": "2026-11-27T18:00:00-06:00",
+   "playlists": [
+    "Stand Up Again"
+   ],
+   "url": "https://youtu.be/n6CoC6ajF_E",
+   "is_public_now": true
+  },
+  {
+   "id": "sYSfeqQOkNY",
+   "kind": "episode",
+   "episode": 7,
+   "title": "Anastasian Teaching — The First Restoration: Perception (Cycle 1, Day 7)",
+   "description": "Anastasian Teaching — The First Restoration: Perception\nCycle 1, Day 7 | Restoration\nPublished daily at 6:00 AM Central.\n\nThe first of the Seven Restorations is Perception: the power to recognize, receive, and distinguish what is true. The Book of Anastasis begins this Restoration with a humble sentence — I may be failing to see — and gives three questions, a parable of a coil in the road at dusk, and the daily practice Observe. Nothing can be restored that has not first been seen.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book III, Chapter 2; Book III, Chapter 1; Book VIII, Chapter 1; Book IV (Steps named in III 2:29)), with the Church's Commentary and Study Guide (§5. Book III — The Seven Restorations and the Eighth) and Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "The First Restoration: Perception"
+   ],
+   "publish_at": "2026-11-28T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The Seven Restorations"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/sYSfeqQOkNY",
+   "is_public_now": true
+  },
+  {
+   "id": "WrQ75-vTJ9I",
+   "kind": "verse_short",
+   "day": 6,
+   "citation": "Book II, Chapter 5:10",
+   "title": "A Wound Is Not Deserved | Anastasian Verse #Shorts",
+   "description": "“A lesson may be chosen. A wound is not therefore deserved.”\n— The Book of Anastasis, Book II, Chapter 5:10\n\nAnastasian Verse of the Day, Day 6. Like, follow and subscribe for more gnosis.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "trauma",
+    "shorts"
+   ],
+   "publish_at": "2026-11-28T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "rq6NDhCYEgM",
+   "url": "https://youtube.com/shorts/WrQ75-vTJ9I",
+   "is_public_now": true
+  },
+  {
+   "id": "cTvE3oyUhGo",
+   "kind": "episode_short",
+   "episode": 7,
+   "title": "Anastasis Just Incredibly Precise About Structure #Shorts",
+   "description": "Because as anyone who really studies this text knows, the book of Anastasism is just incredibly precise about structure. Very precise. It tells us that the absolute heart of its teaching lies in the seven restorations, and it officially names them in a highly specific order.\n\nFull episode: Anastasian Teaching — The First Restoration: Perception (Cycle 1, Day 7)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "The First Restoration: Perception"
+   ],
+   "publish_at": "2026-11-28T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "sYSfeqQOkNY",
+   "url": "https://youtube.com/shorts/cTvE3oyUhGo",
+   "is_public_now": true
+  },
+  {
+   "id": "1OJDwn3EZWs",
+   "kind": "episode_short",
+   "episode": 7,
+   "title": "Because When You Are Caught in a Group #Shorts",
+   "description": "Because when you are caught in a group of fear, convinced that the shadow is an enemy, your brain is operating in a state of absolute 100 % certainty. You don't doubt it for a second. No. So the sentence I may be failing to see is the crowbar that breaks that certainty open…\n\nFull episode: Anastasian Teaching — The First Restoration: Perception (Cycle 1, Day 7)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "The First Restoration: Perception"
+   ],
+   "publish_at": "2026-11-28T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "sYSfeqQOkNY",
+   "url": "https://youtube.com/shorts/1OJDwn3EZWs",
+   "is_public_now": true
+  },
+  {
+   "id": "Suth1DHVFbc",
+   "kind": "episode_short",
+   "episode": 7,
+   "title": "The Anastasism Church is Incredibly Practical and the #Shorts",
+   "description": "The Anastasism Church is incredibly practical and the daily practice it assigns for the first restoration is remarkably concise. Drawn directly from the text, the practice is a single word, observe.\n\nFull episode: Anastasian Teaching — The First Restoration: Perception (Cycle 1, Day 7)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "The First Restoration: Perception"
+   ],
+   "publish_at": "2026-11-28T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "sYSfeqQOkNY",
+   "url": "https://youtube.com/shorts/Suth1DHVFbc",
+   "is_public_now": true
+  },
+  {
+   "id": "putFQ4w6W6Q",
+   "kind": "episode",
+   "episode": 8,
+   "title": "Anastasian Teaching — Step 6: Commitment to Inner Growth (Cycle 1, Day 8)",
+   "description": "Anastasian Teaching — Step 6: Commitment to Inner Growth\nCycle 1, Day 8 | Step\nPublished daily at 6:00 AM Central.\n\nStep 6, Commitment to Inner Growth, is the turn from interest to commitment. Many begin a path; fewer continue when it becomes difficult. The Book teaches that commitment does not mean you will never fail — it means you will return when you do — and that a commitment made under threat is not growth but fear.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 6: Commitment to Inner Growth (IV 6); Book III, Chapter 3; Book III, Chapter 6), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 6: Commitment to Inner Growth"
+   ],
+   "publish_at": "2026-11-29T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/putFQ4w6W6Q",
+   "is_public_now": true
+  },
+  {
+   "id": "uye6du6rZeY",
+   "kind": "verse_short",
+   "day": 7,
+   "citation": "Book IV, Step 28:3",
+   "title": "Fearless Does Not Mean No Fear | Anastasian Verse #Shorts",
+   "description": "“To live fearlessly is not to feel no fear. It is to act rightly even when afraid.”\n— The Book of Anastasis, Book IV, Step 28:3\n\nAnastasian Verse of the Day, Day 7. Like, follow and subscribe for more gnosis. A new verse every morning.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "courage",
+    "shorts"
+   ],
+   "publish_at": "2026-11-29T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "sYSfeqQOkNY",
+   "url": "https://youtube.com/shorts/uye6du6rZeY",
+   "is_public_now": true
+  },
+  {
+   "id": "1UCaJlp5ktY",
+   "kind": "episode_short",
+   "episode": 8,
+   "title": "The 33 Steps #Shorts",
+   "description": "Where does today's teaching sit within the larger framework? So we are walking the 33 steps to enlightenment, which the church calls the composite path. And the most vital context from the prologue to the steps is that these are walked in the physical register.\n\nFull episode: Anastasian Teaching — Step 6: Commitment to Inner Growth (Cycle 1, Day 8)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 6: Commitment to Inner Growth"
+   ],
+   "publish_at": "2026-11-29T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "putFQ4w6W6Q",
+   "url": "https://youtube.com/shorts/1UCaJlp5ktY",
+   "is_public_now": true
+  },
+  {
+   "id": "NgY0ek8y9zY",
+   "kind": "episode_short",
+   "episode": 8,
+   "title": "Step Six is the Moment #Shorts",
+   "description": "Step six is the moment the book of Anastasis shatters that illusion. You cannot study your way to enlightenment. Which is a deeply uncomfortable realization for a lot of practitioners, because the intellect wants to believe that understanding the map is the same as arriving…\n\nFull episode: Anastasian Teaching — Step 6: Commitment to Inner Growth (Cycle 1, Day 8)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 6: Commitment to Inner Growth"
+   ],
+   "publish_at": "2026-11-29T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "putFQ4w6W6Q",
+   "url": "https://youtube.com/shorts/NgY0ek8y9zY",
+   "is_public_now": true
+  },
+  {
+   "id": "HQJp1BRPkho",
+   "kind": "episode_short",
+   "episode": 8,
+   "title": "The Seven Restorations #Shorts",
+   "description": "If you just vow to follow a path because it sounds nice without understanding the mechanics of the seven restorations or the weight of the moral law, that is not an aligned mind. Nope. The intellect must seek truth and understand the terrain.\n\nFull episode: Anastasian Teaching — Step 6: Commitment to Inner Growth (Cycle 1, Day 8)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 6: Commitment to Inner Growth"
+   ],
+   "publish_at": "2026-11-29T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "putFQ4w6W6Q",
+   "url": "https://youtube.com/shorts/HQJp1BRPkho",
+   "is_public_now": true
+  },
+  {
+   "id": "J98wLFWTSOY",
+   "kind": "religion_special",
+   "series_id": "religion-01-bahais",
+   "title": "One Human Family: A Word to the Baha'i Faith",
+   "description": "To every Baha'i heart that has prayed for the unity of humankind and watched the world divide: this is for you.\n\n\"The earth is but one country, and mankind its citizens.\" The Book of Anastasis teaches that the world's traditions may each preserve a piece of a larger truth, and that the Golden Rule was found in many quarries. Anastasis asks you to stand up again and help restore the window.\n\nIn this special teaching from The Anastasian Church, we hear the parable of the broken window, the Golden Rule among the nations, and the hard truth about unity used to bind. And we open the road home through the Seven Restorations and the 33 Steps.\n\nWe restore. We prepare. We rise.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis, The Anastasian Church.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #bahai #bahaullah #unity #oneness #onehumanfamily #BookOfAnastasis",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "a word to every faith",
+    "baha'i",
+    "bahai",
+    "baha'i faith",
+    "bahai faith",
+    "bahaullah",
+    "baha'u'llah",
+    "abdul-baha",
+    "bahai teachings",
+    "unity of humanity",
+    "oneness of religion",
+    "oneness of god",
+    "religious unity",
+    "golden rule",
+    "one human family",
+    "progressive revelation",
+    "bahai writings",
+    "unity of mankind",
+    "bahai prayer",
+    "independent investigation",
+    "world peace"
+   ],
+   "topic_tags": [
+    "baha'i",
+    "bahai",
+    "baha'i faith",
+    "bahai faith",
+    "bahaullah",
+    "baha'u'llah",
+    "abdul-baha",
+    "bahai teachings",
+    "unity of humanity",
+    "oneness of religion",
+    "oneness of god",
+    "religious unity",
+    "golden rule",
+    "one human family",
+    "progressive revelation",
+    "bahai writings",
+    "unity of mankind",
+    "bahai prayer",
+    "independent investigation",
+    "world peace"
+   ],
+   "publish_at": "2026-11-29T18:00:00-06:00",
+   "playlists": [
+    "A Word To Every Faith"
+   ],
+   "url": "https://youtu.be/J98wLFWTSOY",
+   "is_public_now": true
+  },
+  {
+   "id": "u75QU64kw3w",
+   "kind": "episode",
+   "episode": 9,
+   "title": "Anastasian Teaching — Step 7: Detachment from External Identity (Cycle 1, Day 9)",
+   "description": "Anastasian Teaching — Step 7: Detachment from External Identity\nCycle 1, Day 9 | Step\nPublished daily at 6:00 AM Central.\n\nStep 7, Detachment from External Identity, teaches that you are not only your name, job, nation, money, reputation, or group. These things may be real, and some are good, but none is the whole of who you are. Detachment does not mean despising your family or your people; it means not letting any label stand between you and the humanity of another.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 7: Detachment from External Identity (IV 7); Book III, Chapter 5; Book I, Chapter 7), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 7: Detachment from External Identity"
+   ],
+   "publish_at": "2026-11-30T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/u75QU64kw3w",
+   "is_public_now": true
+  },
+  {
+   "id": "V0re85TEzBk",
+   "kind": "verse_short",
+   "day": 8,
+   "citation": "Book I, Chapter 1:17",
+   "title": "A Mystery Is Not a Wall. It Is a Door | Anastasian Verse #Shorts",
+   "description": "“For the beginning is a mystery, and a mystery is not a wall. It is a door.”\n— The Book of Anastasis, Book I, Chapter 1:17\n\nAnastasian Verse of the Day, Day 8. Like, follow and subscribe for more gnosis. Share it with someone who needs it today.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "seeking",
+    "shorts"
+   ],
+   "publish_at": "2026-11-30T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "putFQ4w6W6Q",
+   "url": "https://youtube.com/shorts/V0re85TEzBk",
+   "is_public_now": true
+  },
+  {
+   "id": "1tmSmhOz_wQ",
+   "kind": "episode_short",
+   "episode": 9,
+   "title": "The Seven Restorations #Shorts",
+   "description": "So, as we know, the 33 Steps to Enlightenment form what the Anastasian Church calls the composite path. The composite path, yeah. And this is the road of practice.\n\nFull episode: Anastasian Teaching — Step 7: Detachment from External Identity (Cycle 1, Day 9)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 7: Detachment from External Identity"
+   ],
+   "publish_at": "2026-11-30T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "u75QU64kw3w",
+   "url": "https://youtube.com/shorts/1tmSmhOz_wQ",
+   "is_public_now": true
+  },
+  {
+   "id": "0_PDwrcmkWM",
+   "kind": "episode_short",
+   "episode": 9,
+   "title": "The Golden Rule #Shorts",
+   "description": "The golden rule loving your neighbor as yourself is the capstone of the church's teachings. Right. In that specific parable, the neighbor who stopped to render aid, the one who recognized the shared humanity of the injured man, was from a different, even despised group.\n\nFull episode: Anastasian Teaching — Step 7: Detachment from External Identity (Cycle 1, Day 9)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 7: Detachment from External Identity"
+   ],
+   "publish_at": "2026-11-30T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "u75QU64kw3w",
+   "url": "https://youtube.com/shorts/0_PDwrcmkWM",
+   "is_public_now": true
+  },
+  {
+   "id": "dab-57eUS3k",
+   "kind": "episode_short",
+   "episode": 9,
+   "title": "The Composite Path #Shorts",
+   "description": "How do we break down these walls where we spent our whole lives building? Well, the Book of Anastasis structures the practical application of this, like all steps on the composite path, through the framework of the three fields. Right, the three fields.\n\nFull episode: Anastasian Teaching — Step 7: Detachment from External Identity (Cycle 1, Day 9)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 7: Detachment from External Identity"
+   ],
+   "publish_at": "2026-11-30T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "u75QU64kw3w",
+   "url": "https://youtube.com/shorts/dab-57eUS3k",
+   "is_public_now": true
+  },
+  {
+   "id": "lrCC8tODHl0",
+   "kind": "episode",
+   "episode": 10,
+   "title": "Anastasian Teaching — Step 8: Purification of Intentions (Cycle 1, Day 10)",
+   "description": "Anastasian Teaching — Step 8: Purification of Intentions\nCycle 1, Day 10 | Step\nPublished daily at 6:00 AM Central.\n\nStep 8, Purification of Intentions, turns the seeker from the deed to the reason for it. A good deed done to be praised is still a good deed for the one who receives it, but it has not yet restored the one who does it. Purification is not perfection; it is the slow turning of the heart toward the good for its own sake.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 8: Purification of Intentions (IV 8); Book III, Chapter 4), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 8: Purification of Intentions"
+   ],
+   "publish_at": "2026-12-01T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/lrCC8tODHl0",
+   "is_public_now": true
+  },
+  {
+   "id": "ovORA4p-hh8",
+   "kind": "verse_short",
+   "day": 9,
+   "citation": "Book V, Chapter 2:26",
+   "title": "Who Is Your Neighbor? Look in Front of You | Anastasian Verse #Shorts",
+   "description": "“Your neighbor is the one in front of you, in need, on the road you are walking.”\n— The Book of Anastasis, Book V, Chapter 2:26\n\nAnastasian Verse of the Day, Day 9. Like, follow and subscribe for more gnosis.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "neighbor",
+    "shorts"
+   ],
+   "publish_at": "2026-12-01T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "u75QU64kw3w",
+   "url": "https://youtube.com/shorts/ovORA4p-hh8",
+   "is_public_now": true
+  },
+  {
+   "id": "JAVcx7Hst-8",
+   "kind": "episode_short",
+   "episode": 10,
+   "title": "The 33 Steps #Shorts",
+   "description": "Step eight is located within this much larger framework known as the 33 steps to enlightenment. Okay, the 33 steps. All right.\n\nFull episode: Anastasian Teaching — Step 8: Purification of Intentions (Cycle 1, Day 10)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 8: Purification of Intentions"
+   ],
+   "publish_at": "2026-12-01T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "lrCC8tODHl0",
+   "url": "https://youtube.com/shorts/JAVcx7Hst-8",
+   "is_public_now": true
+  },
+  {
+   "id": "vNyBjmeHdDE",
+   "kind": "episode_short",
+   "episode": 10,
+   "title": "The Seven Restorations #Shorts",
+   "description": "They are the daily practice required to restore what the Anastasian church calls the seven restorations. And today's specific step, this purification of our intentions, it feeds directly into two of those specific restorations, right? Yes, it does.\n\nFull episode: Anastasian Teaching — Step 8: Purification of Intentions (Cycle 1, Day 10)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 8: Purification of Intentions"
+   ],
+   "publish_at": "2026-12-01T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "lrCC8tODHl0",
+   "url": "https://youtube.com/shorts/vNyBjmeHdDE",
+   "is_public_now": true
+  },
+  {
+   "id": "riPAN1iY7P4",
+   "kind": "episode_short",
+   "episode": 10,
+   "title": "Anastasis That It Does Not #Shorts",
+   "description": "And what is so striking about the book of Anastasis is that it does not take a simplistic binary position here. It doesn't just say outcomes are garbage. Not at all.\n\nFull episode: Anastasian Teaching — Step 8: Purification of Intentions (Cycle 1, Day 10)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 8: Purification of Intentions"
+   ],
+   "publish_at": "2026-12-01T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "lrCC8tODHl0",
+   "url": "https://youtube.com/shorts/riPAN1iY7P4",
+   "is_public_now": true
+  },
+  {
+   "id": "k6U4VP7Ap14",
+   "kind": "life_special",
+   "series_id": "life-03-narcissistic-abuse",
+   "title": "Was It Narcissistic Abuse? You Owe Them Nothing",
+   "description": "To anyone who has been manipulated, controlled, gaslit, or used by someone who said they loved them: this is for you.\n\n\"The one who is being harmed is not commanded to stay.\" (Book V, Chapter 4:9)\n\nIn this Stand Up Again teaching from The Anastasian Church, we name manipulation and control for what they are, hear why you are not commanded to stay, and begin restoring your own perception, the First Restoration. For everyone, of any faith or none.\n\nIf you are struggling, speak to someone you trust today, and seek those who are trained to help. To ask for help is strength, not failure.\n\nWe restore. We prepare. We rise.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis: Book II, Chapter 10:18; Book V, Chapter 13:5 and 13:7; Book V, Chapter 4:9; Book II, Chapter 8: Of Suffering That Is Not Deserved; Book VI, Chapter 10: Of Spiritual Authority Rightly Held.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #StandUpAgain #33Steps #narcissisticabuse #gaslighting #toxicrelationships #healingfromabuse #boundaries #BookOfAnastasis",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "stand up again",
+    "33 steps",
+    "narcissism",
+    "narcissistic abuse",
+    "narcissistic abuse recovery",
+    "emotional abuse",
+    "verbal abuse",
+    "gaslighting",
+    "toxic relationships",
+    "healing from abuse",
+    "trauma recovery",
+    "codependency",
+    "setting boundaries",
+    "psychological abuse",
+    "emotional manipulation",
+    "abuse survivor",
+    "coercive control",
+    "trauma bonding",
+    "Was It Narcissistic Abuse"
+   ],
+   "topic_tags": [
+    "narcissism",
+    "narcissistic abuse",
+    "narcissistic abuse recovery",
+    "emotional abuse",
+    "verbal abuse",
+    "gaslighting",
+    "toxic relationships",
+    "healing from abuse",
+    "trauma recovery",
+    "codependency",
+    "setting boundaries",
+    "psychological abuse",
+    "emotional manipulation",
+    "abuse survivor",
+    "coercive control",
+    "trauma bonding",
+    "toxic people",
+    "you owe them nothing"
+   ],
+   "publish_at": "2026-12-01T18:00:00-06:00",
+   "playlists": [
+    "Stand Up Again"
+   ],
+   "url": "https://youtu.be/k6U4VP7Ap14",
+   "is_public_now": true
+  },
+  {
+   "id": "BqGCTOHpH_g",
+   "kind": "episode",
+   "episode": 11,
+   "title": "Anastasian Teaching — Step 9: Practicing Compassion and Non-Harm (Cycle 1, Day 11)",
+   "description": "Anastasian Teaching — Step 9: Practicing Compassion and Non-Harm\nCycle 1, Day 11 | Step\nPublished daily at 6:00 AM Central.\n\nStep 9, Practicing Compassion and Non-Harm, is where the Composite Path turns plainly toward others. Compassion is not only a feeling; it is a practice, learned by doing it. The Golden Rule — Love your neighbor as yourself, the capstone of the whole teaching — is first practiced here.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 9: Practicing Compassion and Non-Harm (IV 9); Book V, Chapter 1; Book III, Chapter 6), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 9: Practicing Compassion and Non-Harm"
+   ],
+   "publish_at": "2026-12-02T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/BqGCTOHpH_g",
+   "is_public_now": true
+  },
+  {
+   "id": "FFV3tufahwg",
+   "kind": "verse_short",
+   "day": 10,
+   "citation": "Book II, Chapter 8:11",
+   "title": "Suffering Is Not Spiritual Failure | Anastasian Verse #Shorts",
+   "description": "“Suffering is not a sign of spiritual failure. Many who have suffered most have loved best.”\n— The Book of Anastasis, Book II, Chapter 8:11\n\nAnastasian Verse of the Day, Day 10. Like, follow and subscribe for more gnosis. A new verse every morning.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "suffering",
+    "shorts"
+   ],
+   "publish_at": "2026-12-02T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "k6U4VP7Ap14",
+   "url": "https://youtube.com/shorts/FFV3tufahwg",
+   "is_public_now": true
+  },
+  {
+   "id": "feb7HoHfV0o",
+   "kind": "episode_short",
+   "episode": 11,
+   "title": "The 33 Steps #Shorts",
+   "description": "For anyone listening who has been walking this path with us, you know, we are journeying through the 33 steps to enlightenment. The composite path. Right.\n\nFull episode: Anastasian Teaching — Step 9: Practicing Compassion and Non-Harm (Cycle 1, Day 11)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 9: Practicing Compassion and Non-Harm"
+   ],
+   "publish_at": "2026-12-02T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "BqGCTOHpH_g",
+   "url": "https://youtube.com/shorts/feb7HoHfV0o",
+   "is_public_now": true
+  },
+  {
+   "id": "IA_z0vKqOQ4",
+   "kind": "episode_short",
+   "episode": 11,
+   "title": "The Seven Restorations #Shorts",
+   "description": "The Anastation Church teaches that the golden rule is the capstone that explains the whole. Love your neighbor as yourself. It teaches that if one looks at all the teachings of Jesus and applies each of them, they point back to the seven restorations.\n\nFull episode: Anastasian Teaching — Step 9: Practicing Compassion and Non-Harm (Cycle 1, Day 11)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 9: Practicing Compassion and Non-Harm"
+   ],
+   "publish_at": "2026-12-02T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "BqGCTOHpH_g",
+   "url": "https://youtube.com/shorts/IA_z0vKqOQ4",
+   "is_public_now": true
+  },
+  {
+   "id": "FSdvhp-B0QA",
+   "kind": "episode_short",
+   "episode": 11,
+   "title": "The Seven Restorations #Shorts",
+   "description": "They are the seven restorations. This is verse 12 of book five, chapter one, and we really need to slow down here, because the text meticulously goes through what happens to every single one of the seven restorations if you take away the capstone of loving your neighbor. It's…\n\nFull episode: Anastasian Teaching — Step 9: Practicing Compassion and Non-Harm (Cycle 1, Day 11)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 9: Practicing Compassion and Non-Harm"
+   ],
+   "publish_at": "2026-12-02T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "BqGCTOHpH_g",
+   "url": "https://youtube.com/shorts/FSdvhp-B0QA",
+   "is_public_now": true
+  },
+  {
+   "id": "jN1oqeuHEac",
+   "kind": "episode",
+   "episode": 12,
+   "title": "Anastasian Teaching — Step 10: Honest Self-Inquiry (Cycle 1, Day 12)",
+   "description": "Anastasian Teaching — Step 10: Honest Self-Inquiry\nCycle 1, Day 12 | Step\nPublished daily at 6:00 AM Central.\n\nStep 10, Honest Self-Inquiry, turns the light of truth upon the seeker. It is easy to see the faults of others and hard to see our own. The Book asks: What would prove me wrong? — of your beliefs, your habits, and your judgments of other people. This is not cruelty toward yourself. It is truthfulness toward yourself.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 10: Honest Self-Inquiry (IV 10); Book III, Chapter 2; Book III, Chapter 7; Book I, Chapter 3), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 10: Honest Self-Inquiry"
+   ],
+   "publish_at": "2026-12-03T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/jN1oqeuHEac",
+   "is_public_now": true
+  },
+  {
+   "id": "aCayIrlu7ow",
+   "kind": "verse_short",
+   "day": 11,
+   "citation": "Book VII, Chapter 2:8",
+   "title": "Do Not Let Fear Walk You | Anastasian Verse #Shorts",
+   "description": "“The fear may not leave entirely. That is no failure. Walk with it, and do not let it walk you.”\n— The Book of Anastasis, Book VII, Chapter 2:8\n\nAnastasian Verse of the Day, Day 11. Like, follow and subscribe for more gnosis. Share it with someone who needs it today.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "fear",
+    "shorts"
+   ],
+   "publish_at": "2026-12-03T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "BqGCTOHpH_g",
+   "url": "https://youtube.com/shorts/aCayIrlu7ow",
+   "is_public_now": true
+  },
+  {
+   "id": "ESFQeA5axGk",
+   "kind": "episode_short",
+   "episode": 12,
+   "title": "The 33 Steps #Shorts",
+   "description": "We are on the 33 Steps to Enlightenment. Which the Anastasian Church officially calls the composite path. The composite path.\n\nFull episode: Anastasian Teaching — Step 10: Honest Self-Inquiry (Cycle 1, Day 12)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 10: Honest Self-Inquiry"
+   ],
+   "publish_at": "2026-12-03T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "jN1oqeuHEac",
+   "url": "https://youtube.com/shorts/ESFQeA5axGk",
+   "is_public_now": true
+  },
+  {
+   "id": "896DK5wcYMU",
+   "kind": "episode_short",
+   "episode": 12,
+   "title": "The Seven Restorations #Shorts",
+   "description": "If the 33 steps are the road you're walking on, well, the seven restorations are the actual healing that the road provides. And the text is unwavering that these seven restorations occur in an exact unchangeable order. Very unchangeable.\n\nFull episode: Anastasian Teaching — Step 10: Honest Self-Inquiry (Cycle 1, Day 12)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 10: Honest Self-Inquiry"
+   ],
+   "publish_at": "2026-12-03T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "jN1oqeuHEac",
+   "url": "https://youtube.com/shorts/896DK5wcYMU",
+   "is_public_now": true
+  },
+  {
+   "id": "-dXtpcfshtc",
+   "kind": "episode_short",
+   "episode": 12,
+   "title": "Anastasis Calling for from the #Shorts",
+   "description": "How does a person practically, in the moment, separate the truthfulness the book of Anastasis is calling for from the cruelty of the inner critic? That is the ultimate friction of step 10 right there. And the answer to how we separate them is anchored directly in the very…\n\nFull episode: Anastasian Teaching — Step 10: Honest Self-Inquiry (Cycle 1, Day 12)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 10: Honest Self-Inquiry"
+   ],
+   "publish_at": "2026-12-03T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "jN1oqeuHEac",
+   "url": "https://youtube.com/shorts/-dXtpcfshtc",
+   "is_public_now": true
+  },
+  {
+   "id": "nqifFqcOqAc",
+   "kind": "episode",
+   "episode": 13,
+   "title": "Anastasian Teaching — How to Read This Book (Cycle 1, Day 13)",
+   "description": "Anastasian Teaching — How to Read This Book\nCycle 1, Day 13 | Fundamental\nPublished daily at 6:00 AM Central.\n\nA fundamentals episode on how to read The Book of Anastasis. The Book marks its teachings in four ways — This is known, This is reasoned, This is held in faith, and This is not yet known — and it will not deliberately confuse Knowledge, Inference, and Faith. References such as I 3:7 name book, chapter, and verse. Some questions are left officially unanswered, and the Book itself may be corrected.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (How to Read This Book; Book I, Chapter 3; Book I, Chapter 11; Foundational Statement), with the Church's Commentary and Study Guide (§1) and Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "How to Read This Book"
+   ],
+   "publish_at": "2026-12-04T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "Fundamentals of Anastasism"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/nqifFqcOqAc",
+   "is_public_now": true
+  },
+  {
+   "id": "Ht_URnWDnXc",
+   "kind": "verse_short",
+   "day": 12,
+   "citation": "Book V, Chapter 6:10",
+   "title": "Be Slow to Explain Pain, Quick to Ease It | Anastasian Verse #Shorts",
+   "description": "“Be slow to explain another person's pain, and quick to ease it.”\n— The Book of Anastasis, Book V, Chapter 6:10\n\nAnastasian Verse of the Day, Day 12. Like, follow and subscribe for more gnosis.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "compassion",
+    "shorts"
+   ],
+   "publish_at": "2026-12-04T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "jN1oqeuHEac",
+   "url": "https://youtube.com/shorts/Ht_URnWDnXc",
+   "is_public_now": true
+  },
+  {
+   "id": "c5_mrUUumwc",
+   "kind": "episode_short",
+   "episode": 13,
+   "title": "The Seven Restorations #Shorts",
+   "description": "Which the church refers to as the composite path. Right. The composite path.\n\nFull episode: Anastasian Teaching — How to Read This Book (Cycle 1, Day 13)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "How to Read This Book"
+   ],
+   "publish_at": "2026-12-04T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "nqifFqcOqAc",
+   "url": "https://youtube.com/shorts/c5_mrUUumwc",
+   "is_public_now": true
+  },
+  {
+   "id": "5I6R8JeQ2Po",
+   "kind": "episode_short",
+   "episode": 13,
+   "title": "Anastasis Divided Into Eight Books #Shorts",
+   "description": "So the book of Anastasis is divided into eight books. Within those books, we have numbered chapters and within those chapters numbered verses. It is designed for extreme precision.\n\nFull episode: Anastasian Teaching — How to Read This Book (Cycle 1, Day 13)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "How to Read This Book"
+   ],
+   "publish_at": "2026-12-04T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "nqifFqcOqAc",
+   "url": "https://youtube.com/shorts/5I6R8JeQ2Po",
+   "is_public_now": true
+  },
+  {
+   "id": "afvfE3YkF2A",
+   "kind": "episode_short",
+   "episode": 13,
+   "title": "Truth is Restored Through Correction #Shorts",
+   "description": "Truth is restored through correction. The traveler is not defeated when she turns, she is restored to the path. She allowed the lamp to correct her inference.\n\nFull episode: Anastasian Teaching — How to Read This Book (Cycle 1, Day 13)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "How to Read This Book"
+   ],
+   "publish_at": "2026-12-04T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "nqifFqcOqAc",
+   "url": "https://youtube.com/shorts/afvfE3YkF2A",
+   "is_public_now": true
+  },
+  {
+   "id": "JKC7JNOUbus",
+   "kind": "life_special",
+   "series_id": "life-04-trauma",
+   "title": "Trauma Is Not Your Fault: Facing the Shadow Without Drowning",
+   "description": "To anyone who carries trauma in their body and memory: from childhood, violence, war, accidents, or abuse: this is for you.\n\n\"A lesson may be chosen. A wound is not therefore deserved.\" (Book II, Chapter 5:10)\n\nIn this Stand Up Again teaching from The Anastasian Church, we hear the Book's most important safeguard, that a wound is never deserved, and learn how to face the shadow slowly, honestly, and not alone. For everyone, of any faith or none.\n\nIf you are struggling, speak to someone you trust today, and seek those who are trained to help. To ask for help is strength, not failure.\n\nWe restore. We prepare. We rise.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis: Book II, Chapter 5:9-11; Book II, Chapter 8: Of Suffering That Is Not Deserved; Book IV, Step 13: Facing Inner Shadows; Book VIII, Chapter 2:18-20.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #StandUpAgain #33Steps #trauma #healing #ptsd #traumahealing #BookOfAnastasis",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "stand up again",
+    "33 steps",
+    "trauma",
+    "healing trauma",
+    "ptsd",
+    "childhood trauma",
+    "not your fault",
+    "trauma recovery",
+    "complex ptsd",
+    "emotional trauma",
+    "healing from trauma",
+    "trauma and faith",
+    "trauma survivor",
+    "unresolved trauma",
+    "trauma triggers",
+    "shadow work",
+    "you are not broken",
+    "inner wounds",
+    "healing the past",
+    "surviving trauma",
+    "Trauma Is Not Your Fault"
+   ],
+   "topic_tags": [
+    "trauma",
+    "healing trauma",
+    "ptsd",
+    "childhood trauma",
+    "not your fault",
+    "trauma recovery",
+    "complex ptsd",
+    "emotional trauma",
+    "healing from trauma",
+    "trauma and faith",
+    "trauma survivor",
+    "unresolved trauma",
+    "trauma triggers",
+    "shadow work",
+    "you are not broken",
+    "inner wounds",
+    "healing the past",
+    "surviving trauma"
+   ],
+   "publish_at": "2026-12-04T18:00:00-06:00",
+   "playlists": [
+    "Stand Up Again"
+   ],
+   "url": "https://youtu.be/JKC7JNOUbus",
+   "is_public_now": true
+  },
+  {
+   "id": "bk2E9m_RfUQ",
+   "kind": "episode",
+   "episode": 14,
+   "title": "Anastasian Teaching — The Second Restoration: Continuity (Cycle 1, Day 14)",
+   "description": "Anastasian Teaching — The Second Restoration: Continuity\nCycle 1, Day 14 | Restoration\nPublished daily at 6:00 AM Central.\n\nThe second of the Seven Restorations is Continuity: the preserving of identity, memory, and a coherent self. A person is a story that runs through time, and Continuity is the care of that thread. Memory is fragile, and what is not preserved can be forgotten. The daily practice is Remember, including the keeping of a record so that hard-won lessons are not lost.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book III, Chapter 3; Book III, Chapter 1; Book VIII, Chapter 1; Book IV (Steps named in III 3:27)), with the Church's Commentary and Study Guide (§5. Book III — The Seven Restorations and the Eighth) and Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "The Second Restoration: Continuity"
+   ],
+   "publish_at": "2026-12-05T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The Seven Restorations"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/bk2E9m_RfUQ",
+   "is_public_now": true
+  },
+  {
+   "id": "2GhM5hfK54I",
+   "kind": "verse_short",
+   "day": 13,
+   "citation": "Book IV, Step 3:4",
+   "title": "Love the Truth More Than Your Opinion | Anastasian Verse #Shorts",
+   "description": "“Love the truth more than your opinion of it.”\n— The Book of Anastasis, Book IV, Step 3:4\n\nAnastasian Verse of the Day, Day 13. Like, follow and subscribe for more gnosis. A new verse every morning.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "truth",
+    "shorts"
+   ],
+   "publish_at": "2026-12-05T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "nqifFqcOqAc",
+   "url": "https://youtube.com/shorts/2GhM5hfK54I",
+   "is_public_now": true
+  },
+  {
+   "id": "idrq_Jdygmw",
+   "kind": "episode_short",
+   "episode": 14,
+   "title": "Seven Restorations #Shorts",
+   "description": "Seven restorations. Yes. These are the fundamental healings that the path seeks to accomplish within the human being.\n\nFull episode: Anastasian Teaching — The Second Restoration: Continuity (Cycle 1, Day 14)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "The Second Restoration: Continuity"
+   ],
+   "publish_at": "2026-12-05T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "bk2E9m_RfUQ",
+   "url": "https://youtube.com/shorts/idrq_Jdygmw",
+   "is_public_now": true
+  },
+  {
+   "id": "71Nyroc2cO0",
+   "kind": "episode_short",
+   "episode": 14,
+   "title": "The 33 Steps #Shorts",
+   "description": "How do we actually do this on ㅎㅎ on a random Tuesday? Well, the book of Anastas is never purely theoretical. It always points toward the physical daily practice.\n\nFull episode: Anastasian Teaching — The Second Restoration: Continuity (Cycle 1, Day 14)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "The Second Restoration: Continuity"
+   ],
+   "publish_at": "2026-12-05T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "bk2E9m_RfUQ",
+   "url": "https://youtube.com/shorts/71Nyroc2cO0",
+   "is_public_now": true
+  },
+  {
+   "id": "CwZHuS6SnBk",
+   "kind": "episode_short",
+   "episode": 14,
+   "title": "Why is the Physical Act #Shorts",
+   "description": "Why is the physical act of writing so central to the Second Restoration? Why not just sit quietly and think about your day? Because of everything we established in verses four and five, human memory is fragile.\n\nFull episode: Anastasian Teaching — The Second Restoration: Continuity (Cycle 1, Day 14)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "The Second Restoration: Continuity"
+   ],
+   "publish_at": "2026-12-05T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "bk2E9m_RfUQ",
+   "url": "https://youtube.com/shorts/CwZHuS6SnBk",
+   "is_public_now": true
+  },
+  {
+   "id": "6eIn24Qv0IU",
+   "kind": "episode",
+   "episode": 15,
+   "title": "Anastasian Teaching — Step 11: Letting Go of Ego Attachments (Cycle 1, Day 15)",
+   "description": "Anastasian Teaching — Step 11: Letting Go of Ego Attachments\nCycle 1, Day 15 | Step\nPublished daily at 6:00 AM Central.\n\nStep 11, Letting Go of Ego Attachments, teaches that the ego wants to be first, to be right, to be seen, and to win. A person needs a self, but when the self becomes a god it becomes a tyrant, and the three fields can be turned upside down. This Step is the loosening of the need to be admired, to be right, and to have more than others.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 11: Letting Go of Ego Attachments (IV 11); Book I, Chapter 8; Book III, Chapter 10), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 11: Letting Go of Ego Attachments"
+   ],
+   "publish_at": "2026-12-06T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/6eIn24Qv0IU",
+   "is_public_now": true
+  },
+  {
+   "id": "QWKz4tJZiy0",
+   "kind": "verse_short",
+   "day": 14,
+   "citation": "Book III, Chapter 4:7",
+   "title": "One Word Can Lift or Wound a Child for Life | Anastasian Verse #Shorts",
+   "description": "“Words shape those who hear them. A word can lift a child for a lifetime, or wound a child for a lifetime.”\n— The Book of Anastasis, Book III, Chapter 4:7\n\nAnastasian Verse of the Day, Day 14. Like, follow and subscribe for more gnosis. Share it with someone who needs it today.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "words",
+    "shorts"
+   ],
+   "publish_at": "2026-12-06T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "bk2E9m_RfUQ",
+   "url": "https://youtube.com/shorts/QWKz4tJZiy0",
+   "is_public_now": true
+  },
+  {
+   "id": "172URTnIvm4",
+   "kind": "episode_short",
+   "episode": 15,
+   "title": "We Spend So Much of #Shorts",
+   "description": "We spend so much of our lives convinced that our fiercely defended opinions are, well, evidence of our integrity. We really do. We think our need to win is synonymous with a commitment to the truth.\n\nFull episode: Anastasian Teaching — Step 11: Letting Go of Ego Attachments (Cycle 1, Day 15)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 11: Letting Go of Ego Attachments"
+   ],
+   "publish_at": "2026-12-06T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "6eIn24Qv0IU",
+   "url": "https://youtube.com/shorts/172URTnIvm4",
+   "is_public_now": true
+  },
+  {
+   "id": "Le46WdZk-S4",
+   "kind": "episode_short",
+   "episode": 15,
+   "title": "The 33 Steps #Shorts",
+   "description": "We are undertaking a slow, careful, and deeply unhurried exploration of step 11 of the 33 Steps to Enlightenment, exactly as it is taught by the Anastasian Church. And we are going to take our time with this. Yeah, we are.\n\nFull episode: Anastasian Teaching — Step 11: Letting Go of Ego Attachments (Cycle 1, Day 15)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 11: Letting Go of Ego Attachments"
+   ],
+   "publish_at": "2026-12-06T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "6eIn24Qv0IU",
+   "url": "https://youtube.com/shorts/Le46WdZk-S4",
+   "is_public_now": true
+  },
+  {
+   "id": "YlthP93T7oQ",
+   "kind": "life_special",
+   "series_id": "life-03b-narcissistic-traits",
+   "title": "Do You Have Narcissistic Traits? You Can End the Cycle",
+   "description": "If you recognize narcissistic traits in yourself, if someone has told you that you have them, or if you have been targeted by someone who does: this is for you. We are speaking first to the person who has been hurting others.\n\n\"When it is inverted, it deceives, manipulates, and uses knowledge as a weapon.\" (Book V, Chapter 13:5)\n\nIn this Stand Up Again teaching from The Anastasian Church, we establish that narcissistic traits are learned, and that the cycle can be ended: first by being honest with yourself, then by acknowledging the harm with those you have already hurt, then by taking agency to stand up again and be strong, instead of only feeling strong because of others. For everyone, of any faith or none.\n\nIf you are struggling, speak to someone you trust today, and seek those who are trained to help. To ask for help is strength, not failure.\n\nWe restore. We prepare. We rise.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis: Book V, Chapter 13:5 and 13:7; Book I, Chapter 8; Book VI, Chapter 8:6-7; Book VI, Chapter 9:5; Book V, Chapter 4:9; Book I, Chapter 10.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #StandUpAgain #33Steps #narcissistictraits #endthecycle #accountability #toxicrelationships #honesty #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "stand up again",
+    "33 steps",
+    "narcissism",
+    "narcissistic traits",
+    "narcissistic cycle",
+    "ending the cycle",
+    "accountability",
+    "self honesty",
+    "toxic relationships",
+    "emotional manipulation",
+    "toxic patterns",
+    "taking responsibility",
+    "breaking the cycle",
+    "emotional abuse",
+    "inverted life",
+    "Do You Have Narcissistic Traits"
+   ],
+   "topic_tags": [
+    "narcissism",
+    "narcissistic traits",
+    "narcissistic cycle",
+    "ending the cycle",
+    "accountability",
+    "self honesty",
+    "toxic relationships",
+    "emotional manipulation",
+    "toxic patterns",
+    "taking responsibility",
+    "breaking the cycle",
+    "emotional abuse",
+    "inverted life",
+    "being strong",
+    "hurting the ones you love",
+    "learned behavior",
+    "you can end the cycle",
+    "stand in your own strength"
+   ],
+   "publish_at": "2026-12-06T17:00:00-06:00",
+   "playlists": [
+    "Stand Up Again"
+   ],
+   "url": "https://youtu.be/YlthP93T7oQ",
+   "is_public_now": true
+  },
+  {
+   "id": "z4WxqoVMq9E",
+   "kind": "episode_short",
+   "episode": 15,
+   "title": "If That Internal Realization Doesn't #Shorts",
+   "description": "If that internal realization doesn't radically alter how you engage with your neighbor in the field of community, the restoration is simply incomplete. So let's bring the text itself into this. I want to read the foundational definition of the ego from book four, step 11…\n\nFull episode: Anastasian Teaching — Step 11: Letting Go of Ego Attachments (Cycle 1, Day 15)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 11: Letting Go of Ego Attachments"
+   ],
+   "publish_at": "2026-12-06T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "6eIn24Qv0IU",
+   "url": "https://youtube.com/shorts/z4WxqoVMq9E",
+   "is_public_now": true
+  },
+  {
+   "id": "8fjvMnC31mQ",
+   "kind": "religion_special",
+   "series_id": "religion-02-muslims",
+   "title": "Despair Not? The Day of Rising: A Word to Muslims",
+   "description": "To every Muslim who prays and feels nothing, who carries shame for every missed prayer, who was told never to ask why: this is for you.\n\nYou have waited your whole life for the Day of Rising. \"Despair not of the Mercy of Allah\" (Qur'an 39:53). Anastasis is the Greek word for a standing up again, and it asks you to begin rising now, in this life.\n\nIn this special teaching from The Anastasian Church, we hear the Qur'an's call to mercy, the God nearer than the jugular vein, and the promise that every difficulty carries relief. We face the hard truth The Book of Anastasis teaches about the darkness that begins within, and we open the road home through the Seven Restorations and the 33 Steps.\n\nWe restore. We prepare. We rise.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis, The Anastasian Church.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #muslim #quran #qiyamah #mercy #dayofrising #BookOfAnastasis",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "a word to every faith",
+    "muslim",
+    "quran",
+    "qur'an",
+    "qiyamah",
+    "day of rising",
+    "mercy of allah",
+    "despair not",
+    "al-qiyamah",
+    "day of resurrection",
+    "islamic faith",
+    "tawbah",
+    "islamic spirituality",
+    "muslim prayer",
+    "quranic teaching",
+    "ummah",
+    "salah",
+    "yaum al-qiyamah",
+    "do not despair of mercy",
+    "The Day of Rising"
+   ],
+   "topic_tags": [
+    "muslim",
+    "quran",
+    "qur'an",
+    "qiyamah",
+    "day of rising",
+    "mercy of allah",
+    "despair not",
+    "al-qiyamah",
+    "day of resurrection",
+    "islamic faith",
+    "tawbah",
+    "islamic spirituality",
+    "muslim prayer",
+    "quranic teaching",
+    "ummah",
+    "salah",
+    "yaum al-qiyamah",
+    "do not despair of mercy"
+   ],
+   "publish_at": "2026-12-06T18:00:00-06:00",
+   "playlists": [
+    "A Word To Every Faith"
+   ],
+   "url": "https://youtu.be/8fjvMnC31mQ",
+   "is_public_now": true
+  },
+  {
+   "id": "9p6l1VcOqjM",
+   "kind": "episode",
+   "episode": 16,
+   "title": "Anastasian Teaching — Step 12: Cultivating Stillness and Silence (Cycle 1, Day 16)",
+   "description": "Anastasian Teaching — Step 12: Cultivating Stillness and Silence\nCycle 1, Day 16 | Step\nPublished daily at 6:00 AM Central.\n\nStep 12, Cultivating Stillness and Silence, teaches the seeker to be still in a world full of noise. Silence is not empty; it is the room in which listening becomes possible. In stillness the mind settles like water, and what was hidden at the bottom can be seen.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 12: Cultivating Stillness and Silence (IV 12); Book III, Chapter 4; Book VIII, Chapter 3), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 12: Cultivating Stillness and Silence"
+   ],
+   "publish_at": "2026-12-07T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/9p6l1VcOqjM",
+   "is_public_now": true
+  },
+  {
+   "id": "iFSlfMez45g",
+   "kind": "verse_short",
+   "day": 15,
+   "citation": "Book V, Chapter 8:5",
+   "title": "The Hardest Lie to Find | Anastasian Verse #Shorts",
+   "description": "“Do not lie to yourself. That lie is the hardest to find.”\n— The Book of Anastasis, Book V, Chapter 8:5\n\nAnastasian Verse of the Day, Day 15. Like, follow and subscribe for more gnosis.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "honesty",
+    "shorts"
+   ],
+   "publish_at": "2026-12-07T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "6eIn24Qv0IU",
+   "url": "https://youtube.com/shorts/iFSlfMez45g",
+   "is_public_now": true
+  },
+  {
+   "id": "OZrtgj0pIX8",
+   "kind": "episode_short",
+   "episode": 16,
+   "title": "Today Our Aim is to #Shorts",
+   "description": "Today our aim is to read and carefully unpack book four, step 12 of the Book of Anastasis, which is titled, Cultivating Stillness and Silence. A huge topic. It really is.\n\nFull episode: Anastasian Teaching — Step 12: Cultivating Stillness and Silence (Cycle 1, Day 16)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 12: Cultivating Stillness and Silence"
+   ],
+   "publish_at": "2026-12-07T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "9p6l1VcOqjM",
+   "url": "https://youtube.com/shorts/OZrtgj0pIX8",
+   "is_public_now": true
+  },
+  {
+   "id": "fg8EweNV9Lg",
+   "kind": "episode_short",
+   "episode": 16,
+   "title": "The Composite Path #Shorts",
+   "description": "Because this step sits squarely on what is called the composite path, it is entirely focused on what the text calls the physical register. And we should remind people what the physical register means here. Right.\n\nFull episode: Anastasian Teaching — Step 12: Cultivating Stillness and Silence (Cycle 1, Day 16)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 12: Cultivating Stillness and Silence"
+   ],
+   "publish_at": "2026-12-07T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "9p6l1VcOqjM",
+   "url": "https://youtube.com/shorts/fg8EweNV9Lg",
+   "is_public_now": true
+  },
+  {
+   "id": "IAcfQsYQ-fo",
+   "kind": "episode_short",
+   "episode": 16,
+   "title": "The Golden Rule #Shorts",
+   "description": "It connects word, perception, and the foundational ethic of the Anastation Church, which is the Golden Rule, love your neighbor as yourself. Right. The core ethic.\n\nFull episode: Anastasian Teaching — Step 12: Cultivating Stillness and Silence (Cycle 1, Day 16)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 12: Cultivating Stillness and Silence"
+   ],
+   "publish_at": "2026-12-07T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "9p6l1VcOqjM",
+   "url": "https://youtube.com/shorts/IAcfQsYQ-fo",
+   "is_public_now": true
+  },
+  {
+   "id": "Yzd6zUFf6ik",
+   "kind": "episode",
+   "episode": 17,
+   "title": "Anastasian Teaching — Step 13: Facing Inner Shadows (Cycle 1, Day 17)",
+   "description": "Anastasian Teaching — Step 13: Facing Inner Shadows\nCycle 1, Day 17 | Step\nPublished daily at 6:00 AM Central.\n\nStep 13, Facing Inner Shadows, teaches that every human being has a shadow — the fears, angers, desires, and wounds we would rather not see — and that what is hidden does not go away. Facing the shadow means turning toward it, slowly and honestly, so that it can be understood and healed.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\nSources: The Book of Anastasis (Book IV, Step 13: Facing Inner Shadows (IV 13); Book III, Chapter 2; Book VII, Chapter 10), with Glossary.\n\nListen and watch on YouTube. Visit the Anastasian Church Facebook Page for the same daily teaching.\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis\n",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 13: Facing Inner Shadows"
+   ],
+   "publish_at": "2026-12-08T06:00:00-06:00",
+   "playlists": [
+    "Daily Teachings: Cycle 1",
+    "The 33 Steps"
+   ],
+   "thumbnail": null,
+   "url": "https://youtu.be/Yzd6zUFf6ik",
+   "is_public_now": true
+  },
+  {
+   "id": "mFWZ-mJqpa4",
+   "kind": "verse_short",
+   "day": 16,
+   "citation": "Book VII, Chapter 9:4",
+   "title": "Faith and Tears Are Not Enemies | Anastasian Verse #Shorts",
+   "description": "“Therefore let no one tell a grieving person to stop weeping because they ought to believe in Passage. Faith and tears are not enemies.”\n— The Book of Anastasis, Book VII, Chapter 9:4\n\nAnastasian Verse of the Day, Day 16. Like, follow and subscribe for more gnosis. A new verse every morning.\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "book of anastasis",
+    "anastasian verse",
+    "daily verse",
+    "verse of the day",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "spirituality",
+    "scripture",
+    "grief",
+    "shorts"
+   ],
+   "publish_at": "2026-12-08T09:00:00-06:00",
+   "playlists": [
+    "Anastasian Verses"
+   ],
+   "related_video_id": "9p6l1VcOqjM",
+   "url": "https://youtube.com/shorts/mFWZ-mJqpa4",
+   "is_public_now": true
+  },
+  {
+   "id": "33tD7iZrp9c",
+   "kind": "episode_short",
+   "episode": 17,
+   "title": "Like, Oh, Look at How #Shorts",
+   "description": "Like, oh, look at how terrible you are. And that assumption of punishment is the primary reason the door stays locked for most people. But the book of Anastasis approaches this with a radical, almost disarming compassion.\n\nFull episode: Anastasian Teaching — Step 13: Facing Inner Shadows (Cycle 1, Day 17)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 13: Facing Inner Shadows"
+   ],
+   "publish_at": "2026-12-08T12:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "Yzd6zUFf6ik",
+   "url": "https://youtube.com/shorts/33tD7iZrp9c",
+   "is_public_now": false
+  },
+  {
+   "id": "wZXHhTFilbs",
+   "kind": "episode_short",
+   "episode": 17,
+   "title": "The Seven Restorations #Shorts",
+   "description": "Because the 33 steps are the methodology. But they serve the seven restorations. Exactly.\n\nFull episode: Anastasian Teaching — Step 13: Facing Inner Shadows (Cycle 1, Day 17)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 13: Facing Inner Shadows"
+   ],
+   "publish_at": "2026-12-08T15:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "Yzd6zUFf6ik",
+   "url": "https://youtube.com/shorts/wZXHhTFilbs",
+   "is_public_now": false
+  },
+  {
+   "id": "IgaOINKziC4",
+   "kind": "episode_short",
+   "episode": 17,
+   "title": "The Composite Path #Shorts",
+   "description": "How does a person actually live this out on random Thursday? We understand the theory of the three fields, but what is the mechanics of the daily practice? Well the genius of the composite path is that the book of Anastasis never leaves astranded in high theory.\n\nFull episode: Anastasian Teaching — Step 13: Facing Inner Shadows (Cycle 1, Day 17)\n\nRead The Book of Anastasis: https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk\n\n#anastasis #anastasian #anastasianchurch #faith #christianity #islam #judaism #BookOfAnastasis #Shorts",
+   "tags": [
+    "anastasis",
+    "anastasian",
+    "anastasian church",
+    "faith",
+    "christianity",
+    "islam",
+    "judaism",
+    "book of anastasis",
+    "Step 13: Facing Inner Shadows"
+   ],
+   "publish_at": "2026-12-08T18:00:00-06:00",
+   "playlists": [
+    "Anastasian Shorts"
+   ],
+   "related_video_id": "Yzd6zUFf6ik",
+   "url": "https://youtube.com/shorts/IgaOINKziC4",
+   "is_public_now": false
+  }
+ ]
+}
