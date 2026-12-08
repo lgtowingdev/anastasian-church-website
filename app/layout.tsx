@@ -4,7 +4,7 @@ import { BookBanner } from "@/components/book-banner";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
-import { TabBar } from "@/components/tab-bar";
+import { MobileNavProvider } from "@/components/mobile-nav";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 import { siteUrl } from "@/lib/site";
 import { body, display, displayItalic, ui } from "./fonts";
@@ -37,11 +37,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#content">
           Skip to content
         </a>
-        <Header />
-        {children}
-        <BookBanner />
-        <Footer />
-        <TabBar />
+        <MobileNavProvider>
+          <Header />
+          {children}
+          <BookBanner />
+          <Footer />
+        </MobileNavProvider>
         <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
       </body>
     </html>

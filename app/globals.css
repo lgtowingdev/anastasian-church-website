@@ -61,27 +61,38 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header, .site-footer, .ui, button, .btn, nav, .verse-num, .kicker, .eyebrow, summary {
   font-family: var(--font-ui), "Segoe UI", sans-serif;
 }
+:root {
+  --header-h: 3.7rem;
+  --reader-bar-h: 3.4rem;
+  --tab-h: 3.5rem;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+html { overflow-x: clip; }
 .site-header {
   position: sticky;
   top: 0;
   z-index: 10;
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  padding: 0.7rem 1rem;
-  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  gap: 0.5rem;
+  min-height: var(--header-h);
+  padding: 0.45rem 0.75rem;
+  background: var(--bg);
   border-bottom: 1px solid var(--line);
-  backdrop-filter: blur(10px);
 }
+body:has(.reader-shell) .site-header { position: static; }
 .brand {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.45rem;
+  min-width: 0;
+  flex: 1;
   color: var(--text);
   text-decoration: none;
   font-weight: 560;
   letter-spacing: 0.01em;
 }
+.brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .brand .sign { width: 1.7rem; height: 2.4rem; }
 .desktop-nav { display: none; }
 .nav-toggle { margin-left: auto; }
@@ -264,18 +275,48 @@ label { display: flex; flex-direction: column; gap: 0.25rem; font-family: var(--
 .book-strip {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  width: min(1120px, calc(100% - 2rem));
-  min-height: 64px;
+  gap: 0.5rem;
+  width: min(1120px, 100%);
   height: 72px;
+  max-height: 72px;
   margin: 0 auto;
-  padding: 0 0.2rem;
+  padding: 0 0.75rem;
   box-sizing: border-box;
+  overflow: hidden;
 }
-.book-strip img { height: 56px; width: auto; flex: none; }
-.book-strip p { margin: 0; flex: 1; font-size: 0.95rem; line-height: 1.25; }
-.book-strip-actions { display: flex; gap: 0.4rem; flex: none; }
-.book-strip-btn { min-height: 40px; padding: 0 0.65rem; font-size: 0.8rem; }
+.book-strip img { height: 52px; width: auto; flex: none; }
+.book-strip-title {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.book-strip-actions { display: flex; gap: 0.35rem; flex: none; }
+.book-strip-btn {
+  height: 32px;
+  min-height: 32px;
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  border: 1px solid var(--gold);
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-ui), sans-serif;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+.book-strip-btn.is-waiting {
+  color: var(--muted);
+  border-style: dashed;
+  border-color: color-mix(in srgb, var(--muted) 45%, transparent);
+  opacity: 0.72;
+  cursor: not-allowed;
+}
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 1.4rem 1rem 2.4rem;
@@ -334,11 +375,20 @@ h2, h3 { font-family: var(--font-display), Georgia, serif; font-weight: 600; lin
 }
 .reader-bar {
   position: sticky;
-  top: 3.25rem;
-  z-index: 8;
+  top: 0;
+  z-index: 12;
+  min-height: var(--reader-bar-h);
   padding: 0.35rem 0;
-  background: color-mix(in srgb, var(--bg) 94%, transparent);
+  background: var(--bg);
   border-bottom: 1px solid var(--line);
+}
+:target,
+.verse-inline {
+  scroll-margin-top: calc(var(--header-h) + 0.4rem);
+}
+body:has(.reader-shell) :target,
+body:has(.reader-shell) .verse-inline {
+  scroll-margin-top: calc(var(--reader-bar-h) + 0.45rem);
 }
 .reader-where, .reader-aa, .reader-arrow, .reader-settings button, .sheet button, .sheet a, .chapter-grid a, .book-picker button, .book-picker a {
   min-height: 44px;
@@ -357,7 +407,7 @@ h2, h3 { font-family: var(--font-display), Georgia, serif; font-weight: 600; lin
 .reader-settings button { padding: 0 0.7rem; }
 .scripture-flow { font-size: var(--reader-size, 20px); line-height: 1.75; }
 html[data-reader-font="sans"] .scripture-flow { font-family: var(--font-ui), "Segoe UI", sans-serif; }
-.verse-inline { scroll-margin-top: 8rem; }
+.pager a { min-width: 0; overflow-wrap: anywhere; }
 .verse-inline.is-selected { background: var(--soft); border-radius: 0.2rem; }
 .verse-sup {
   font-size: 0.62em;
@@ -389,7 +439,6 @@ html[data-reader-font="sans"] .scripture-flow { font-family: var(--font-ui), "Se
 .chapter-grid a { display: flex; align-items: center; justify-content: center; }
 .chapter-grid a[aria-current="page"] { color: var(--bg); background: var(--gold); }
 .verse-tools { bottom: 0; padding: 0.45rem 0.7rem 0.7rem; }
-.reader-arrows { display: none; }
 .tab-bar { display: none; }
 @media (max-width: 899px) {
   .share-native { display: list-item; }
@@ -400,14 +449,17 @@ html[data-reader-font="sans"] .scripture-flow { font-family: var(--font-ui), "Se
     right: 0;
     bottom: 0;
     z-index: 35;
-    height: 56px;
+    box-sizing: border-box;
+    height: calc(var(--tab-h) + var(--safe-b));
+    padding: 0 0.2rem var(--safe-b);
     background: var(--bg);
     border-top: 1px solid var(--line);
     justify-content: space-around;
+    align-items: center;
   }
   .tab-bar a {
-    min-width: 44px;
-    min-height: 44px;
+    min-width: 40px;
+    min-height: 40px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -416,24 +468,13 @@ html[data-reader-font="sans"] .scripture-flow { font-family: var(--font-ui), "Se
     font-family: var(--font-ui), sans-serif;
     font-size: 0.78rem;
   }
-  body { padding-bottom: 56px; }
-  .reader-arrows {
-    display: flex;
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 56px;
-    z-index: 34;
-    justify-content: space-between;
-    padding: 0.25rem 0.6rem;
-    background: var(--bg);
-    border-top: 1px solid var(--line);
-  }
-  .book-strip { height: auto; min-height: 64px; padding: 0.35rem 0; }
+  .tab-arrow { font-size: 1.5rem; flex: none; }
+  body { padding-bottom: calc(var(--tab-h) + var(--safe-b)); }
+  .book-strip { height: 72px; max-height: 72px; padding: 0 0.55rem; gap: 0.35rem; }
   .book-strip img { height: 48px; }
-  .book-strip p { font-size: 0.82rem; }
-  .reader-page { padding-bottom: 8rem; }
-  .verse-tools { bottom: 6.6rem; }
+  .book-strip-title { font-size: 0.78rem; }
+  .book-strip-btn { height: 30px; min-height: 30px; padding: 0 0.35rem; font-size: 0.68rem; }
+  .verse-tools { bottom: calc(var(--tab-h) + var(--safe-b)); }
 }
 @media print {
   .site-header, .site-footer, .share, .book-strip, .theme-toggle, .pager, .tab-bar, .reader-bar, .reader-arrows, .verse-tools, .sheet { display: none !important; }

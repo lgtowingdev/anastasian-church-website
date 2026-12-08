@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useReaderEnds } from "./mobile-nav";
 import { ShareMenu } from "./share-menu";
 import type { PickerBook, ReadingStop } from "@/lib/reading";
 
@@ -21,6 +22,12 @@ export function ReaderShell({ path, barLabel, books, prev, next, children }: Pro
   const [size, setSize] = useState(20);
   const [font, setFont] = useState<"serif" | "sans">("serif");
   const [selected, setSelected] = useState<{ id: string; path: string; title: string; text: string } | null>(null);
+  const setEnds = useReaderEnds();
+
+  useEffect(() => {
+    setEnds({ prev, next });
+    return () => setEnds(null);
+  }, [prev, next, setEnds]);
 
   useEffect(() => {
     try {
@@ -146,10 +153,6 @@ export function ReaderShell({ path, barLabel, books, prev, next, children }: Pro
         {children}
       </div>
       <Pager prev={prev} next={next} />
-      <nav className="reader-arrows" aria-label="Chapters">
-        <Arrow href={prev?.href} label={prev ? `Previous: ${prev.title}` : "Previous"} disabled={!prev} direction="prev" />
-        <Arrow href={next?.href} label={next ? `Next: ${next.title}` : "Next"} disabled={!next} direction="next" />
-      </nav>
       {selected ? (
         <div className="verse-tools" role="dialog" aria-label={selected.title}>
           <div className="verse-tool-actions">
