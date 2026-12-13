@@ -51,13 +51,13 @@ Edit `content/book-links.json`:
 
 ```json
 {
-  "paperbackUrl": null,
-  "kindleUrl": null,
+  "paperbackUrl": "https://www.amazon.com/dp/B0HVYMYVH5",
+  "kindleUrl": "https://www.amazon.com/dp/B0HVYHSS5W",
   "driveUrl": "https://drive.google.com/file/d/10x8xdMRJffwnEavdHpGZd03CmqdXlaxl/view?usp=drivesdk"
 }
 ```
 
-- `paperbackUrl` and `kindleUrl` are `null` until the Amazon pages exist. A null URL shows a disabled **Coming soon** button. A URL shows **Buy on Amazon** for that format, opening in a new tab with `rel="noopener noreferrer"`. No prices are shown.
+- A set `paperbackUrl` or `kindleUrl` shows **Paperback** or **Kindle** and opens that page in a new tab with `rel="noopener noreferrer"`. A null URL stays a disabled button. No prices are shown.
 - `driveUrl` is the “Read The Book of Anastasis” link.
 
 The cover image used by every banner is the single file `public/images/book-cover.jpg`. Replace that file to swap the cover. Keep the same path.
